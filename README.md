@@ -42,6 +42,7 @@ Three words you will meet: a **stance** is what you expect from the AI (an oracl
 - **[Mode Confusion](https://modefluency.com/calculator-problem)** *(essay)*: what calculators and cockpits teach about working with AI, and why the skill is knowing which mode you are in.
 - **[The Fourteen Stances](THE_FOURTEEN_STANCES.md)** ([on the site](https://modefluency.com/stances.html)): the fourteen things people expect from an AI, each with its failure mode and its one rule.
 - **[The AI-Human Engineering Stack](The%20AI-Human%20Engineering%20Stack.pdf)**: five layers (what to do, know, want, doubt, become) and two meta-functions (how to know, where to run). The architecture of delegating work to a machine.
+- **[The Stack as a paper](https://doi.org/10.5281/zenodo.24692534)** *(preprint, November 2026)*: the same five layers and two meta-functions, with a lexical substrate under them (the wording of every artifact) and eight hypotheses, each with the result that would count against it.
 - **[The Mode Fluency Matrix](MODE_FLUENCY_MATRIX.md)**: which layer carries each stance, and the guardrail that follows.
 - **[The Complete Guide to Specifying Work for AI](The%20Complete%20Guide%20to%20Specifying%20Work%20for%20AI.pdf)**: how to write the work down so the machine does what you meant (Intent Doc, Minimal Viable Spec, PRD).
 - Diagrams: [the agentic loop](agentic_loop.jpg) · [the Stack](agenticengineering.jpg)
@@ -58,4 +59,4 @@ This work builds on Anthropic's AI Fluency framework (the 4Ds), Ethan Mollick's 
 
 ## License and citation
 
-Code and skills are MIT ([LICENSES/MIT.txt](LICENSES/MIT.txt)). Documents, slides and videos are CC BY-SA 4.0 ([LICENSES/CC-BY-SA-4.0.txt](LICENSES/CC-BY-SA-4.0.txt)). Cite as: Sanchez, H. J. (2026). *Mode Fluency*. github.com/hjasanchez/agentic-engineering.
+Code and skills are MIT ([LICENSES/MIT.txt](LICENSES/MIT.txt)). Documents, slides and videos are CC BY-SA 4.0 ([LICENSES/CC-BY-SA-4.0.txt](LICENSES/CC-BY-SA-4.0.txt)). Cite as: Sanchez, H. J. (2026). *Mode Fluency*. github.com/hjasanchez/agentic-engineering. For the Stack, cite the paper: Sanchez, H. (2026). *The AI-Human Engineering Stack: Five layers, two meta-functions and a lexical substrate for directing agentic work*. Zenodo. https://doi.org/10.5281/zenodo.24692534
