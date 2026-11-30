@@ -22,11 +22,11 @@ Use this to:
 
 | Component | Governs | Characteristic artifacts | Scope | Failure signature |
 |---|---|---|---|---|
-| Prompt Engineering | What to do | Structured instructions, role definitions, format specs, task decomposition | Per-session | Incoherent capability — individually plausible, collectively inconsistent |
+| Prompt Engineering | What to do | Structured instructions, role definitions, format specs, task decomposition | Per-session | Misdirected capability — plausible output, wrong for the use |
 | Context Engineering | What to know | State files, context documents, retrieval systems, memory stores, compression protocols | Per-system | Informed incompetence — good instructions, wrong or missing information |
 | Intent Engineering | What to want | Goal hierarchies, values docs, tradeoff specifications, decision boundaries, escalation logic | Per-organization | Misaligned optimization — task done correctly, actual goal undermined |
 | Judgment Engineering | What to doubt | Uncertainty protocols, scope boundaries, pre-implementation checkpoints, escalation conditions | Continuous | Confident wrongness — high metric performance, progressive real-world drift |
-| Coherence Engineering | What to become | Behavioral guidelines, inter-agent protocols, system-level monitoring, architectural principles | Per-ecosystem | Emergent misalignment — each agent correct, collective behavior wrong |
+| Coherence Engineering | What to become | Behavioral guidelines, inter-agent protocols, system-level monitoring, architectural principles | Per-ecosystem | Collective drift — each agent correct, collective behavior wrong |
 | Evaluation Engineering | How to know | Test suites, assertion libraries, layer-attributed diagnostics, autonomous correction loops | Cross-layer | Silent failure — the system can't see what's breaking or where |
 | Harness Engineering | Where and how | Execution platform, tool integrations, orchestration definitions, CI/CD pipeline, session management | Infrastructure | Capability mismatch — the platform constrains what the cognitive layers could do |
 

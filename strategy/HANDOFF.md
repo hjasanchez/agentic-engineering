@@ -79,9 +79,38 @@ answers/README/offer https://claude.ai/artifact/8GfCvf7a8Kxq1VvVsGxT7W
     verification markers resolved (local); first harness kit built, blind-reviewed twice and merged (PR #12); research R12 (navigation pass
     on scalable products), R13 (education track), R14 (grounded ranking of 17 candidates).
 12. **2026-11-02:** classroom pack built from existing material and blind-reviewed twice (PR merged); Bastani et al. wording corrected in R13.
+13. **2026-11-27/28:** preprint of the Stack drafted for Zenodo and SSRN (local, git-ignored): 10 pages, two figures, three tables, 68
+    references, eight hypotheses. Prior-art search, source verification in four passes, one blind review and one Gemini (Neon) review
+    done; fixes applied. 2026-11-30: Henrique read it and liked it; early hypothesis mentions now point to Section 9 and H1 explains
+    Cohen's kappa. 79 references. Henrique ran the second-round prompt in the same Gemini chat: verdict "publish after minor
+    changes" as a conceptual preprint (17 of 39 points resolved, 13 partly, 3 not, 6 declined); its remaining valid points are applied.
+    11 pages; the abstract now says "This is a conceptual paper".
+    Then: author set to "Henrique Sanchez", contact email added, sources re-checked against the documents themselves
+    (research/R17_full_text_checks.md, with a nine-item wishlist), and a final review by a fresh Opus agent (REVIEW-final-2026-11-30.md,
+    verdict "publish after minor changes"); its fixes are applied. Henrique then supplied full texts (strategy/drafts/paper/inbox/): Argyris, ADP 6-0, Searle,
+    Jackson, Ackoff confirmed, Landis & Koch table read; three wording changes followed. He then supplied the last three
+    (Goodhart's 1984 book with the 1975 paper, Cohen 1960, the Bloomberg article): all confirmed, no source is open. He also decided to
+    rename the prompt layer's failure signature to "misdirected capability" in the paper; the site's stack page, the skill's maturity map
+    and the Component Reference Map still say "incoherent capability". Published on Zenodo 2026-11-30 as a preprint, CC BY-SA 4.0:
+    https://doi.org/10.5281/zenodo.24692534 (record checked: file checksum equals the local PDF, abstract and title identical to the paper).
+    Henrique also submitted it to SSRN (awaiting their approval) and posted it on Academia.edu. Same day: the site's stack page, the skill's
+    maturity map and the Component Reference Map took the paper's two signature names ("misdirected capability", and "collective drift" for
+    "emergent misalignment"); the stack page and the README link the DOI; site QA gate 97/97, skill tests 4/4.
 
 ## 5. What is left (suggested order)
-1. **Henrique reads the Stack v2 PDF:** `strategy/drafts/The-AI-Human-Engineering-Stack-v2.pdf` (33 pages; also .md and .html; figures in
+0. **Preprint published (2026-11-30):** https://doi.org/10.5281/zenodo.24692534 (Zenodo, preprint, CC BY-SA 4.0; the concept DOI for all
+   versions ends in 533). Also submitted to SSRN (their approval pending, licence option "no reuse without permission" because SSRN has no
+   CC BY-SA; the PDF carries the licence) and posted on Academia.edu. Not on PhilPapers (off-topic); arXiv would need an endorser.
+   `strategy/drafts/paper/` (git-ignored) holds the published PDF, its source `paper.md`, `build_paper.py`, `check_citations.py`, the briefs,
+   the research files (R15 prior art, R16a-e sources and venues, R17 full-text checks) and four reviews. Zenodo locks published files: any
+   change to the PDF is a new version with a new DOI. Decisions on file for the paper: it stands alone (no reference to the v2 document, no
+   Mode Fluency, the diagnostic is "layer attribution"), no AI-assistance line, author "Henrique Sanchez". Prior art that limits the claims:
+   Vishnyakova (arXiv 2603.09619, 10 Mar 2026), Gartin & Hagerty (2026). Open: (a) no data; a small two-rater coding of public agent
+   failure traces (H1, H2) would answer the reviewers' main criticism; Henrique declined a pilot on 2026-11-27 and may revisit.
+   (b) When SSRN approves, add its link beside the DOI on the stack page and in the README. (c) Henrique's LinkedIn post about the paper
+   (drafts given 2026-11-30; posting is his). (d) The site's stack page still presents the March 2026 text: it has no lexical substrate,
+   membership tests or layer attribution. Bringing it up to the paper is a content decision for Henrique.
+1. **Stack v2 PDF (Henrique called it a rough draft on 2026-11-27; the paper now comes first):** `strategy/drafts/The-AI-Human-Engineering-Stack-v2.pdf` (33 pages; also .md and .html; figures in
    `strategy/drafts/figures/`, SVG is the source; CHANGELOG-v2.md lists every change; the folder is git-ignored until he approves). Lexical
    engineering is the last body section, before the Conclusion; the new master figure has the substrate band under Prompt. One open question
    remains in the changelog (amend Layer 1's role-definition lines or leave v1 text). On approval: copy the PDF and the .md to the repo root
