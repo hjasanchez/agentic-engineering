@@ -111,10 +111,10 @@ answers/README/offer https://claude.ai/artifact/8GfCvf7a8Kxq1VvVsGxT7W
    Vishnyakova (arXiv 2603.09619, 10 Mar 2026), Gartin & Hagerty (2026). Open: (a) no data; a small two-rater coding of public agent
    failure traces (H1, H2) would answer the reviewers' main criticism; Henrique declined a pilot on 2026-11-27 and may revisit.
    (b) When SSRN approves, add its link beside the DOI on the stack page and in the README. (c) Henrique's LinkedIn post about the paper
-   (drafts given 2026-11-30; posting is his). (d) The site's stack page is updated to the paper on the preview branch `preview/stack-page-paper` (2026-12-02; briefs W39, W40,
+   (drafts given 2026-11-30; posting is his). (d) Done: the site's stack page is updated to the paper (branch `preview/stack-page-paper`, 2026-12-02; briefs W39, W40,
    W39b): substrate band in the diagram, three kinds of component, layer attribution figure, an eighth component card, 2,458 words in
-   main (was 1,847). Blind review 22 findings (0 high), 16 applied; site QA gate 97/97. Draft PR open, not merged: Henrique checks it
-   first. Noticed, not changed: index.html and matrix.html still count seven components; the Reference Map, the Audit Protocol and the
+   main (was 1,847). Blind review 22 findings (0 high), 16 applied; site QA gate 97/97. Henrique looked at the preview and approved; merged as PR #19 and live
+   on modefluency.com (checked 2026-12-02). Noticed, not changed: index.html and matrix.html still count seven components; the Reference Map, the Audit Protocol and the
    skill do not know the substrate, and the map and skill say "Confident wrongness" where the paper and the page say "at scale".
 1. **Stack document, November 2026 edition: published in the repo (2026-12-02).** Henrique read the aligned draft and approved the
    upload. Root `The AI-Human Engineering Stack.pdf` is now this edition (36 pages; the March 2026 PDF is in git history, last at commit
