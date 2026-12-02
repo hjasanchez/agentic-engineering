@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-8 0 374 452" role="img" aria-labelledby="f2t f2d">
+  <title id="f2t">Layer attribution</title>
+  <desc id="f2d">Evaluation detects a failure. Five questions are asked from the bottom layer up; the lowest yes names the layer to re-enter. If all five are no, the paraphrase test decides between the lexical substrate and the harness or the limits of the model. After the repair, evaluation runs again.</desc>
+  <defs>
+    <marker id="f2ah" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#111"/>
+    </marker>
+    <style>
+      .f2s { font-family: Georgia, 'Times New Roman', serif; font-size: 10.5px; fill: #111; }
+      .f2m { font-family: 'Courier New', Courier, monospace; font-size: 10.5px; font-weight: bold; fill: #111; }
+      .f2n { font-family: 'Courier New', Courier, monospace; font-size: 9.5px; fill: #1d3a9e; }
+      .f2b { fill: #fff; stroke: #111; stroke-width: 1.2; }
+      .f2g { fill: #efefef; stroke: #777; stroke-width: 1.1; }
+      .f2l { fill: none; stroke: #111; stroke-width: 1.1; }
+      .f2d { fill: none; stroke: #111; stroke-width: 1.1; stroke-dasharray: 5 4; }
+      .f2c { text-anchor: middle; }
+      .f2e { text-anchor: end; }
+    </style>
+  </defs>
+
+  <!-- 1. detection -->
+  <rect class="f2b" x="60" y="6" width="250" height="30" rx="8"/>
+  <text class="f2m f2c" x="185" y="25">EVALUATION DETECTS A FAILURE</text>
+  <path class="f2l" d="M185,36 V56" marker-end="url(#f2ah)"/>
+
+  <!-- 2. attribution: five questions, bottom layer first -->
+  <rect class="f2b" x="30" y="56" width="304" height="186" rx="8"/>
+  <text class="f2m" x="40" y="73">LAYER ATTRIBUTION</text>
+  <text class="f2n f2e" x="326" y="73">re-enter at the lowest yes:</text>
+  <g>
+    <line class="f2l" x1="30" y1="80" x2="334" y2="80" stroke-width="0.6"/>
+    <text class="f2s" x="40" y="98">Instruction unclear or incomplete?</text>
+    <text class="f2m f2e" x="326" y="98">PROMPT</text>
+    <line x1="40" y1="107" x2="326" y2="107" stroke="#bbb" stroke-width="0.5"/>
+    <text class="f2s" x="40" y="125">Information missing, stale or irrelevant?</text>
+    <text class="f2m f2e" x="326" y="125">CONTEXT</text>
+    <line x1="40" y1="134" x2="326" y2="134" stroke="#bbb" stroke-width="0.5"/>
+    <text class="f2s" x="40" y="152">Tradeoff or priority resolved wrongly?</text>
+    <text class="f2m f2e" x="326" y="152">INTENT</text>
+    <line x1="40" y1="161" x2="326" y2="161" stroke="#bbb" stroke-width="0.5"/>
+    <text class="f2s" x="40" y="179">Risk or uncertainty left unflagged?</text>
+    <text class="f2m f2e" x="326" y="179">JUDGMENT</text>
+    <line x1="40" y1="188" x2="326" y2="188" stroke="#bbb" stroke-width="0.5"/>
+    <text class="f2s" x="40" y="206">Inconsistent with other agents or</text>
+    <text class="f2s" x="40" y="220">with earlier work?</text>
+    <text class="f2m f2e" x="326" y="213">COHERENCE</text>
+  </g>
+
+  <!-- five times no -->
+  <path class="f2l" d="M185,242 V274" marker-end="url(#f2ah)"/>
+  <text class="f2n" x="192" y="262">five times no</text>
+
+  <!-- 3. paraphrase test -->
+  <rect class="f2b" x="60" y="274" width="250" height="46" rx="8"/>
+  <text class="f2m f2c" x="185" y="292">PARAPHRASE-SENSITIVITY TEST</text>
+  <text class="f2s f2c" x="185" y="308">Does behavior change when only the wording does?</text>
+
+  <path class="f2l" d="M120,320 V352" marker-end="url(#f2ah)"/>
+  <text class="f2n f2e" x="114" y="340">yes</text>
+  <path class="f2l" d="M262,320 V352" marker-end="url(#f2ah)"/>
+  <text class="f2n" x="268" y="340">no</text>
+
+  <rect class="f2g" x="30" y="352" width="148" height="42" rx="8"/>
+  <text class="f2m f2c" x="104" y="370">LEXICAL SUBSTRATE</text>
+  <text class="f2s f2c" x="104" y="385">reword the artifact</text>
+
+  <rect class="f2b" x="190" y="352" width="144" height="42" rx="8"/>
+  <text class="f2m f2c" x="262" y="370">HARNESS</text>
+  <text class="f2s f2c" x="262" y="385">or the limits of the model</text>
+
+  <!-- 4. repair and evaluate again -->
+  <path class="f2l" d="M104,394 V414 M262,394 V414"/>
+  <rect class="f2b" x="60" y="414" width="250" height="30" rx="8"/>
+  <text class="f2s f2c" x="185" y="433">Repair there, then evaluate again</text>
+  <!-- a yes in attribution leads straight to the repair: right rail -->
+  <path class="f2l" d="M336,90 H342 V226 H336" stroke-width="0.8"/>
+  <path class="f2d" d="M342,158 H352 V429 H310" marker-end="url(#f2ah)"/>
+  <text class="f2n f2c" transform="translate(362,290) rotate(-90)">lowest yes</text>
+  <!-- after the repair, evaluation runs again: outer left rail -->
+  <path class="f2l" d="M60,436 H0 V21 H60" marker-end="url(#f2ah)"/>
+</svg>

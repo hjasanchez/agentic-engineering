@@ -96,6 +96,9 @@ answers/README/offer https://claude.ai/artifact/8GfCvf7a8Kxq1VvVsGxT7W
     Henrique also submitted it to SSRN (awaiting their approval) and posted it on Academia.edu. Same day: the site's stack page, the skill's
     maturity map and the Component Reference Map took the paper's two signature names ("misdirected capability", and "collective drift" for
     "emergent misalignment"); the stack page and the README link the DOI; site QA gate 97/97, skill tests 4/4.
+14. **2026-11-30 to 12-02:** the long Stack document (the v2 draft) aligned with the published paper (W37: 55 changes; blind review W38: 41
+    findings; fix pass W37b: 40 applied), read and approved by Henrique, and put in the repo root in place of the March 2026 PDF, with its
+    Markdown source and figures.
 
 ## 5. What is left (suggested order)
 0. **Preprint published (2026-11-30):** https://doi.org/10.5281/zenodo.24692534 (Zenodo, preprint, CC BY-SA 4.0; the concept DOI for all
@@ -110,11 +113,15 @@ answers/README/offer https://claude.ai/artifact/8GfCvf7a8Kxq1VvVsGxT7W
    (b) When SSRN approves, add its link beside the DOI on the stack page and in the README. (c) Henrique's LinkedIn post about the paper
    (drafts given 2026-11-30; posting is his). (d) The site's stack page still presents the March 2026 text: it has no lexical substrate,
    membership tests or layer attribution. Bringing it up to the paper is a content decision for Henrique.
-1. **Stack v2 PDF (Henrique called it a rough draft on 2026-11-27; the paper now comes first):** `strategy/drafts/The-AI-Human-Engineering-Stack-v2.pdf` (33 pages; also .md and .html; figures in
-   `strategy/drafts/figures/`, SVG is the source; CHANGELOG-v2.md lists every change; the folder is git-ignored until he approves). Lexical
-   engineering is the last body section, before the Conclusion; the new master figure has the substrate band under Prompt. One open question
-   remains in the changelog (amend Layer 1's role-definition lines or leave v1 text). On approval: copy the PDF and the .md to the repo root
-   replacing the old PDF, add the figures, update README and docs/stack.html links, commit. The site copy does not change.
+1. **Stack document, November 2026 edition: published in the repo (2026-12-02).** Henrique read the aligned draft and approved the
+   upload. Root `The AI-Human Engineering Stack.pdf` is now this edition (36 pages; the March 2026 PDF is in git history, last at commit
+   aa4e2ea), `The-AI-Human-Engineering-Stack.md` is its source and `figures/` holds the three figures (PNG, with the two SVG sources). The
+   README links the PDF, the web-page form and the new figures. The build stays local: `strategy/drafts/build_pdf.py` (git-ignored folder);
+   after any edit there, copy the .md, the .pdf and changed figures to the root again. How it was aligned: briefs W37, W38, W37b; the
+   review and change log are in `strategy/drafts/`. Still open for Henrique: the context-rot "half of the context limit" point has no
+   source (worded as a rule of thumb; the Figure 2 image still prints ~100K); the STE word count was dropped as unchecked; author name
+   "Henrique Jr. Sanchez" on the document against "Henrique Sanchez" on the paper. `agentic_loop.jpg` and `agenticengineering.jpg` are still
+   at the root, no longer linked from the README. The site's stack page still presents the March text (item 0 d).
 2. **First harness kit shipped (PR #12), not announced:** `kits/ops-three-quotes/`. Two known check gaps are stated in its README (prose figures only
    loosely checked; a request line mapped to the wrong quote line passes if figures copy cleanly). Next: one design partner (an SME ops manager)
    runs it on two redacted past quote sets; then announce it with the skill. Finance is the second kit.
