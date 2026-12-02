@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 720" width="1000" height="720" role="img" aria-labelledby="t d">
+  <title id="t">AI-Human Engineering Stack</title>
+  <desc id="d">Five stepped layers (Prompt, Context, Intent, Judgment, Coherence engineering) rest on a lexical engineering substrate, inside a harness, with an evaluation bar on the left that loops through every layer. The user begins with the prompt, re-enters layers depending on evaluation, and sets up the harness.</desc>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#111"/>
+    </marker>
+    <style>
+      .serif { font-family: Georgia, 'Times New Roman', serif; fill: #111; font-variant-numeric: lining-nums; }
+      .mono  { font-family: 'Courier New', Courier, monospace; fill: #111; }
+      .name  { font-weight: bold; font-size: 15px; }
+      .q     { font-size: 12px; fill: #333; }
+      .note  { font-family: 'Courier New', Courier, monospace; font-size: 12.5px; fill: #1d3a9e; text-anchor: middle; }
+      .ln    { fill: none; stroke: #111; stroke-width: 1.4; }
+      .dash  { fill: none; stroke: #111; stroke-width: 1.4; stroke-dasharray: 7 5; }
+      .box   { fill: #fff; stroke: #111; stroke-width: 1.6; }
+      .mid   { text-anchor: middle; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="1000" height="720" fill="#fff"/>
+
+  <!-- Title block -->
+  <text class="serif" x="20" y="44" font-size="30" font-weight="bold">AI-Human Engineering Stack</text>
+  <text class="serif" x="20" y="74" font-size="15">A layered framework of intelligence for effective LLM/agentic workflows.</text>
+  <text class="serif" x="20" y="112" font-size="13" fill="#333">2026-11-01</text>
+  <text class="serif" x="20" y="130" font-size="13" fill="#333">CC BY-SA 4.0 · Henrique Jr. Sanchez</text>
+
+  <!-- Harness enclosure (left edge runs behind the evaluation bar) -->
+  <rect class="ln" x="235" y="222" width="535" height="394"/>
+  <text class="mono name mid" x="715" y="172">HARNESS</text>
+  <text class="mono name mid" x="715" y="191">ENGINEERING</text>
+  <text class="mono q mid" x="715" y="209">(Where and how to do)</text>
+
+  <!-- Final output -->
+  <ellipse class="box" cx="483" cy="160" rx="66" ry="38"/>
+  <text class="mono name mid" x="483" y="155">FINAL</text>
+  <text class="mono name mid" x="483" y="175">OUTPUT</text>
+  <path class="ln" d="M483,246 V198" marker-end="url(#ah)"/>
+
+  <!-- Evaluation output runs through the harness back to the user -->
+  <path class="ln" d="M235,230 V208 H70 V588" marker-end="url(#ah)"/>
+
+  <!-- Evaluation loops: bar to layer (arrow), layer back to bar, bracket round the bar -->
+  <g class="ln">
+    <path d="M256,260 H349" marker-end="url(#ah)"/>
+    <path d="M349,286 H256"/>
+    <path d="M214,260 H196 V286 H214"/>
+    <path d="M256,314 H332" marker-end="url(#ah)"/>
+    <path d="M332,340 H256"/>
+    <path d="M214,314 H196 V340 H214"/>
+    <path d="M256,368 H321" marker-end="url(#ah)"/>
+    <path d="M321,394 H256"/>
+    <path d="M214,368 H196 V394 H214"/>
+    <path d="M256,422 H303" marker-end="url(#ah)"/>
+    <path d="M303,448 H256"/>
+    <path d="M214,422 H196 V448 H214"/>
+    <path d="M256,476 H280" marker-end="url(#ah)"/>
+    <path d="M280,508 H256"/>
+    <path d="M214,476 H196 V508 H214"/>
+    <!-- one arrow to the lexical substrate -->
+    <path d="M256,569 H274" marker-end="url(#ah)"/>
+  </g>
+
+  <!-- Each layer depends on the layer beneath it -->
+  <g class="ln">
+    <path d="M630,314 H712 V284 H618" marker-end="url(#ah)"/>
+    <path d="M653,368 H712 V338 H630" marker-end="url(#ah)"/>
+    <path d="M677,422 H712 V392 H653" marker-end="url(#ah)"/>
+    <path d="M700,476 H712 V446 H677" marker-end="url(#ah)"/>
+  </g>
+
+  <!-- Lexical substrate: shadow level beneath the stack, double border, grey -->
+  <rect x="274" y="538" width="432" height="62" rx="10" fill="#efefef" stroke="#777" stroke-width="1.3"/>
+  <rect x="278" y="542" width="424" height="54" rx="7" fill="none" stroke="#777" stroke-width="0.9"/>
+  <text class="mono" x="466" y="565" text-anchor="end" font-size="15" font-weight="bold" fill="#4a4a4a">LEXICAL ENGINEERING</text>
+  <text class="mono" x="466" y="583" text-anchor="end" font-size="12" fill="#555">(How to say it)</text>
+  <text class="mono" x="500" y="557" font-size="11" fill="#555">the substrate:</text>
+  <text class="mono" x="500" y="571" font-size="11" fill="#555">the medium every layer's</text>
+  <text class="mono" x="500" y="585" font-size="11" fill="#555">artifacts are written in</text>
+
+  <!-- The five stepped layers, widest at the bottom -->
+  <rect class="box" x="349" y="246" width="269" height="54" rx="10"/>
+  <text class="mono name mid" x="483.5" y="270">COHERENCE ENGINEERING</text>
+  <text class="mono q mid" x="483.5" y="288">(What to become while doing)</text>
+
+  <rect class="box" x="332" y="300" width="298" height="54" rx="10"/>
+  <text class="mono name mid" x="481" y="324">JUDGMENT ENGINEERING</text>
+  <text class="mono q mid" x="481" y="342">(What to doubt while doing)</text>
+
+  <rect class="box" x="321" y="354" width="332" height="54" rx="10"/>
+  <text class="mono name mid" x="487" y="378">INTENT ENGINEERING</text>
+  <text class="mono q mid" x="487" y="396">(What to want while doing)</text>
+
+  <rect class="box" x="303" y="408" width="374" height="54" rx="10"/>
+  <text class="mono name mid" x="490" y="432">CONTEXT ENGINEERING</text>
+  <text class="mono q mid" x="490" y="450">(What to know while doing)</text>
+
+  <rect class="box" x="280" y="462" width="420" height="64" rx="10"/>
+  <text class="mono mid" x="490" y="490" font-size="17" font-weight="bold">PROMPT ENGINEERING</text>
+  <text class="mono q mid" x="490" y="510">(What to do)</text>
+
+  <!-- Evaluation engineering bar -->
+  <rect class="box" x="214" y="230" width="42" height="378" rx="9"/>
+  <g transform="translate(235,419) rotate(-90)">
+    <text class="mono mid" x="0" y="-5" font-size="14" font-weight="bold">EVALUATION ENGINEERING</text>
+    <text class="mono q mid" x="0" y="13">(How to know while doing)</text>
+  </g>
+
+  <!-- User -->
+  <ellipse class="box" cx="70" cy="628" rx="64" ry="40"/>
+  <text class="mono name mid" x="70" y="633">USER</text>
+
+  <!-- User begins with the prompt (passes through the substrate) -->
+  <path class="ln" d="M134,628 H483 V526" marker-end="url(#ah)"/>
+
+  <!-- User re-enters each layer depending on evaluation -->
+  <g class="dash">
+    <path d="M483,628 H740 V268"/>
+    <path d="M740,268 H618" marker-end="url(#ah)"/>
+    <path d="M740,322 H630" marker-end="url(#ah)"/>
+    <path d="M740,376 H653" marker-end="url(#ah)"/>
+    <path d="M740,430 H677" marker-end="url(#ah)"/>
+  </g>
+
+  <!-- User sets up the harness, and triggers evaluation -->
+  <g class="dash">
+    <path d="M70,668 V705 H840 V494 H770" marker-end="url(#ah)"/>
+    <path d="M235,705 V608" marker-end="url(#ah)"/>
+  </g>
+
+  <!-- Annotations -->
+  <text class="note"><tspan x="235" y="164">Eval runs</tspan><tspan x="235" y="180">through</tspan><tspan x="235" y="196">harness</tspan></text>
+  <text class="note"><tspan x="136" y="360">Each layer</tspan><tspan x="136" y="376">is evaluated</tspan><tspan x="136" y="392">in a loop</tspan><tspan x="136" y="408">autonomously</tspan></text>
+  <text class="note"><tspan x="822" y="350">Each layer</tspan><tspan x="822" y="366">depends on</tspan><tspan x="822" y="382">all layers</tspan><tspan x="822" y="398">beneath it</tspan></text>
+  <text class="note"><tspan x="925" y="490">User sets up the</tspan><tspan x="925" y="506">harness</tspan><tspan x="925" y="522">initially and</tspan><tspan x="925" y="538">may</tspan><tspan x="925" y="554">intervene/adjust</tspan><tspan x="925" y="570">as needed</tspan></text>
+  <text class="note"><tspan x="330" y="652">User begins with</tspan><tspan x="330" y="668">the prompt</tspan></text>
+  <text class="note"><tspan x="640" y="650">User re-enters each layer</tspan><tspan x="640" y="666">if needed depending on</tspan><tspan x="640" y="682">evaluation</tspan></text>
+</svg>
