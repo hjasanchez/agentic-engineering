@@ -7,7 +7,7 @@
 <!-- WORDMARK: the visible name comes from --brand in assets/field.css (one edit renames the practice). This <title>
      is only the no-JS and search fallback; assets/field.js rewrites it from --brand on load. -->
 <title>The AI-Human Engineering Stack · Mode Fluency</title>
-<meta name="description" content="The AI-Human Engineering Stack as a system: Prompt, Context, Intent, Judgment, Coherence, plus Evaluation and Harness. The dependency rule and the diagnostic loop.">
+<meta name="description" content="The AI-Human Engineering Stack as a system: Prompt, Context, Intent, Judgment, Coherence, plus Evaluation and Harness, and the lexical substrate beneath them. The dependency rule and the diagnostic loop.">
 <meta name="color-scheme" content="light dark">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -40,29 +40,31 @@
   <div class="wrap">
     <p class="sys sys-line"><span class="prompt-glyph">&gt;</span> axis 02 <span class="dim">&middot; structure &middot; what must I supply for that expectation to hold?</span></p>
     <h1>The AI-Human Engineering Stack</h1>
-    <p class="lede">Five layers of cognitive engineering, two meta-functions that operate across them, and a user interaction model that ties them together.</p>
-    <div class="prose"><p>Working effectively with AI requires more than writing good prompts. Each layer answers a different categorical question. Each depends on all layers beneath it. The gap between people who use AI effectively and people who struggle is rarely about prompt skill. It is almost always about the invisible layers, the ones the Stack is designed to make visible.</p></div>
+    <p class="lede">Five layers of cognitive engineering, two meta-functions that operate across them, one substrate that all of them are written in, and a user interaction model that ties them together.</p>
+    <div class="prose"><p>Working effectively with AI requires more than writing good prompts. Each layer answers a different categorical question. Each is taken to depend on all layers beneath it. The gap between people who use AI effectively and people who struggle is, in our experience, rarely about prompt skill. It is more often about the invisible layers, the ones the Stack is designed to make visible.</p></div>
   </div>
 </header>
 
 <section class="section" aria-labelledby="sys-title">
   <div class="wrap">
     <p class="sys section-tag"><span class="num">§1</span> system_diagram</p>
-    <h2 id="sys-title">Seven components, one system</h2>
-    <div class="prose"><p>Five layers stack bottom to top, widest at the base. Evaluation runs beside every layer, in a loop; the harness encloses all of it. Each layer is harder to see, harder to specify, and harder to evaluate than the one below.</p></div>
+    <h2 id="sys-title">Five layers, two meta-functions, one substrate</h2>
+    <div class="prose"><p>Five layers stack bottom to top, widest at the base. Under them lies the substrate, lexical engineering. Evaluation runs beside every layer, in a loop, and reaches the substrate too; the harness encloses all of it. Each layer is, we suggest, harder to see, harder to specify, and harder to evaluate than the one below.</p></div>
     <div class="stackdiag" id="stackdiag" role="figure" aria-labelledby="sd-title">
       <p class="sr-only" id="sd-title">Diagram of the AI-Human Engineering Stack, read from the bottom up:</p>
       <ol class="sr-only">
-        <li>The user begins with the prompt, at the bottom of the stack.</li>
+        <li>The substrate, Lexical engineering (how to say it), is a band directly under the prompt layer, as wide as the base of the stack.</li>
+        <li>The user begins with the prompt; the line from the user passes through the substrate.</li>
         <li>Five layers, bottom to top, each depending on all layers beneath it: Prompt engineering (what to do); Context engineering (what to know while doing); Intent engineering (what to want while doing); Judgment engineering (what to doubt while doing); Coherence engineering (what to become while doing).</li>
         <li>Coherence, the top layer, feeds the final output.</li>
-        <li>Evaluation engineering (how to know while doing) is a bar beside all five layers, linked to each one: each layer is evaluated in a loop, autonomously.</li>
-        <li>Harness engineering (where and how to do) encloses the five layers and the evaluation bar. The user sets up the harness initially and may intervene or adjust as needed.</li>
+        <li>Evaluation engineering (how to know while doing) is a bar beside all five layers, linked to each one and to the substrate: each layer is evaluated in a loop, autonomously or by a person.</li>
+        <li>Harness engineering (where and how to do) encloses the layers, the evaluation bar and the substrate. The user sets up the harness initially and may intervene or adjust as needed.</li>
         <li>The user re-enters any layer when evaluation shows it is needed.</li>
       </ol>
       <!-- Visual figure. Static HTML and CSS, correct with JS off; field.js only adds the .is-live class that runs the pulses.
-           Layers are rows bottom-up (flex column-reverse); --i is the step index that narrows each row. To add a band under
-           Prompt later, insert a row before it and shift the --i values up by one. -->
+           Layers are rows bottom-up (flex column-reverse); --i is the step index that narrows each row. The substrate band
+           (.sd-subrow) is the first row, at the same width as Prompt; it has one evaluation arrow, no dependency arrow and no
+           re-entry arrow, and carries the user's line up to Prompt (.sd-thru). -->
       <div class="sd-fig" aria-hidden="true">
         <p class="sd-out sys">final output</p>
         <div class="sd-frame"></div>
@@ -70,6 +72,12 @@
         <p class="sd-hlabel"><span class="sd-ht">Harness engineering</span><span class="sys sd-hq">where and how to do</span></p>
         <div class="sd-evalbar"><span class="sd-evt">Evaluation engineering</span><span class="sys sd-evq">how to know while doing</span></div>
         <div class="sd-layers">
+          <div class="sd-row sd-subrow" style="--i:0">
+            <span class="sd-link"><i class="sd-a sd-a-r"></i></span>
+            <div class="sd-node sd-sub" data-l="lexical"><p class="sd-name">Lexical <span class="sd-eng">engineering</span></p><p class="sd-q">How to say it</p><p class="sys sd-meta">the substrate: the medium every layer&#x27;s artifacts are written in</p></div>
+            <span class="sd-re"></span>
+            <span class="sd-thru"><i class="sd-a sd-a-up"></i></span>
+          </div>
           <div class="sd-row" style="--i:0">
             <span class="sd-link"><i class="sd-a sd-a-r"></i><i class="sd-a sd-a-l"></i></span>
             <div class="sd-node" data-l="prompt"><p class="sd-name"><span class="sd-lnum">L1</span> Prompt <span class="sd-eng">engineering</span></p><p class="sd-q">What to do</p><p class="sys sd-meta"><span><span class="lv">scope</span> Per-session</span> <span><span class="lv">fails as</span> Misdirected capability: plausible output that is wrong for the use</span></p></div>
@@ -78,7 +86,7 @@
           </div>
           <div class="sd-row" style="--i:1">
             <span class="sd-link"><i class="sd-a sd-a-r"></i><i class="sd-a sd-a-l"></i></span>
-            <div class="sd-node" data-l="context"><p class="sd-name"><span class="sd-lnum">L2</span> Context <span class="sd-eng">engineering</span></p><p class="sd-q">What to know while doing</p><p class="sys sd-meta"><span><span class="lv">scope</span> Per-system</span> <span><span class="lv">fails as</span> Informed incompetence: good instructions, wrong or missing information</span></p></div>
+            <div class="sd-node" data-l="context"><p class="sd-name"><span class="sd-lnum">L2</span> Context <span class="sd-eng">engineering</span></p><p class="sd-q">What to know while doing</p><p class="sys sd-meta"><span><span class="lv">scope</span> Per-system</span> <span><span class="lv">fails as</span> Informed incompetence: good instructions, missing, stale or irrelevant information</span></p></div>
             <span class="sd-re"><i class="sd-a sd-a-l sd-dash"></i></span>
             <span class="sd-up"><i class="sd-a sd-a-up"></i></span>
           </div>
@@ -90,21 +98,22 @@
           </div>
           <div class="sd-row" style="--i:3">
             <span class="sd-link"><i class="sd-a sd-a-r"></i><i class="sd-a sd-a-l"></i></span>
-            <div class="sd-node" data-l="judgment"><p class="sd-name"><span class="sd-lnum">L4</span> Judgment <span class="sd-eng">engineering</span></p><p class="sd-q">What to doubt while doing</p><p class="sys sd-meta"><span><span class="lv">scope</span> Continuous</span> <span><span class="lv">fails as</span> Confident wrongness: high metric performance, progressive real-world drift</span></p></div>
+            <div class="sd-node" data-l="judgment"><p class="sd-name"><span class="sd-lnum">L4</span> Judgment <span class="sd-eng">engineering</span></p><p class="sd-q">What to doubt while doing</p><p class="sys sd-meta"><span><span class="lv">scope</span> Continuous</span> <span><span class="lv">fails as</span> Confident wrongness at scale: steady, efficient operation on assumptions that no longer hold</span></p></div>
             <span class="sd-re"><i class="sd-a sd-a-l sd-dash"></i></span>
             <span class="sd-up"><i class="sd-a sd-a-up"></i></span>
           </div>
           <div class="sd-row" style="--i:4">
             <span class="sd-link"><i class="sd-a sd-a-r"></i><i class="sd-a sd-a-l"></i></span>
-            <div class="sd-node" data-l="coherence"><p class="sd-name"><span class="sd-lnum">L5</span> Coherence <span class="sd-eng">engineering</span></p><p class="sd-q">What to become while doing</p><p class="sys sd-meta"><span><span class="lv">scope</span> Per-ecosystem</span> <span><span class="lv">fails as</span> Collective drift: each agent correct, collective behavior wrong</span></p></div>
+            <div class="sd-node" data-l="coherence"><p class="sd-name"><span class="sd-lnum">L5</span> Coherence <span class="sd-eng">engineering</span></p><p class="sd-q">What to become while doing</p><p class="sys sd-meta"><span><span class="lv">scope</span> Per-ecosystem</span> <span><span class="lv">fails as</span> Collective drift: every agent passes its own audit and the system moves somewhere nobody chose</span></p></div>
             <span class="sd-re"><i class="sd-a sd-a-l sd-dash"></i></span>
           </div>
         </div>
         <span class="sd-rail"></span>
         <p class="sd-user sys"><span>user</span><i class="sd-a sd-a-up sd-dash"></i></p>
-        <span class="sd-ulink"><i class="sd-a sd-a-up"></i><i class="sd-hl"></i><i class="sd-hd"></i></span>
+        <span class="sd-ulink"><i class="sd-a sd-a-up sd-shaft"></i><i class="sd-hl"></i><i class="sd-hd"></i></span>
         <ul class="sd-key sys">
-          <li><span class="sd-k sd-k-ev"><i class="sd-a sd-a-r"></i><i class="sd-a sd-a-l"></i></span><span>each layer is evaluated in a loop, autonomously</span></li>
+          <li><span class="sd-k sd-k-sub"></span><span>the substrate, under every layer: the medium their artifacts are written in</span></li>
+          <li><span class="sd-k sd-k-ev"><i class="sd-a sd-a-r"></i><i class="sd-a sd-a-l"></i></span><span>each layer is evaluated in a loop, autonomously or by a person</span></li>
           <li><span class="sd-k sd-k-sp"><i class="sd-a sd-a-up"></i></span><span>each layer depends on all layers beneath it; the top one feeds the final output</span></li>
           <li><span class="sd-k sd-k-u"><i class="sd-a sd-a-r"></i></span><span>the user begins with the prompt</span></li>
           <li><span class="sd-k sd-k-up"><i class="sd-a sd-a-up sd-dash"></i></span><span>the user sets up the harness, and may intervene or adjust as needed</span></li>
@@ -112,7 +121,7 @@
         </ul>
       </div>
     </div>
-    <p class="sys sd-more">The scope and failure signature of all seven components: <a href="#map-title">the component map</a> below.</p>
+    <p class="sys sd-more">The scope and failure signature of all eight components: <a href="#map-title">the component map</a> below.</p>
   </div>
 </section>
 
@@ -120,8 +129,10 @@
   <div class="wrap">
     <p class="sys section-tag"><span class="num">§2</span> dependency_rule</p>
     <h2 id="dep-title">The dependency rule</h2>
-    <div class="prose"><p>Each layer depends on all layers beneath it. A system cannot have strong intent engineering without adequate context engineering: agents can't make aligned tradeoffs without the information to see what they're trading off. A system cannot have strong judgment engineering without clear intent: agents can't know when to doubt themselves if they don't know what they're supposed to want.</p></div>
-    <p class="free-line">Identify the lowest weak layer. That is the binding constraint. Improving any layer above it before fixing the layer below produces diminishing returns. Most architectures in 2026 have their binding constraint at context or intent engineering.</p>
+    <div class="prose"><p>Each layer is taken to depend on all layers beneath it. A system is unlikely to have strong intent engineering without adequate context engineering: agents can't make aligned tradeoffs without the information to see what they're trading off. A system is unlikely to have strong judgment engineering without clear intent: agents can't know when to doubt themselves if they don't know what they're supposed to want.</p></div>
+    <p class="free-line">Identify the lowest weak layer. We expect it to be the binding constraint, and work on any layer above it, before the layer below is fixed, to give diminishing returns. We expect most teams in 2026 to be constrained at context or intent engineering.</p>
+    <h3 style="margin-top:28px">Three kinds of component</h3>
+    <div class="prose"><p>A <strong>layer</strong> answers a question that no other component answers, its failures cannot be repaired by more work at another layer, and without it a whole dimension of the system&#x27;s behavior is left to defaults. A <strong>meta-function</strong> has no content of its own to give the model and operates on every layer at once: remove evaluation and the layers still function, but nobody can see whether they function well. The <strong>substrate</strong> is neither. It is the medium in which every artifact of every layer is written, including the rubric of the judge model that scores the others. Five is what these tests yield, not a claim that five is final.</p></div>
   </div>
 </section>
 
@@ -132,23 +143,48 @@
     <div class="prose"><p>The stack is not a one-shot configuration, but a continuous interaction between the user and the layers, mediated by evaluation.</p>
     <p>The user begins at the bottom, with prompt engineering. Every AI interaction starts with an instruction. But before the first prompt is written, the user has typically already made harness decisions (which tool to use) and may have configured context, intent, judgment and coherence. The stack is configured bottom-up but often set up in parallel.</p></div>
     <h3 style="margin-top:28px">The diagnostic loop</h3>
-    <div class="prose"><p>When output is unsatisfactory, the natural instinct is to rewrite the prompt. The Stack gives a more precise diagnostic.</p></div>
+    <div class="prose"><p>When output is unsatisfactory, the natural instinct is to rewrite the prompt. The Stack gives a more precise diagnostic, layer attribution: assigning the failure to the component that produced it before anything is repaired.</p></div>
     <figure class="loop-fig">
-      <svg viewBox="0 0 360 150" role="img" aria-labelledby="loop-t loop-d"><title id="loop-t">The diagnostic loop</title><desc id="loop-d">Three steps in a cycle: Evaluate detects a problem, Diagnose identifies which layer failed, Re-enter at that layer, then evaluate again.</desc>
+      <svg viewBox="0 0 360 150" role="img" aria-labelledby="loop-t loop-d"><title id="loop-t">The diagnostic loop</title><desc id="loop-d">Three steps in a cycle: Evaluate detects a failure, Diagnose assigns it to a component, Re-enter at that component, then evaluate again.</desc>
         <path class="lp-path" d="M60 62 H300 C300 128 60 128 60 62"/>
         <rect class="lp-node" x="12" y="40" width="96" height="44" rx="2"/><text x="60" y="67" text-anchor="middle">Evaluate</text>
         <rect class="lp-node" x="132" y="40" width="96" height="44" rx="2"/><text x="180" y="67" text-anchor="middle">Diagnose</text>
         <rect class="lp-node" x="252" y="40" width="96" height="44" rx="2"/><text x="300" y="67" text-anchor="middle">Re-enter</text>
         <circle class="lp-dot" r="4"/>
-        <text class="lp-sub" x="180" y="142" text-anchor="middle">at the layer that failed, not always the prompt</text>
+        <text class="lp-sub" x="180" y="142" text-anchor="middle">at the component that failed, not always the prompt</text>
       </svg>
     </figure>
     <ol class="steps">
-      <li><strong>Evaluate.</strong> Evaluation detects a problem, either autonomously (tests fail) or through human review (the output doesn't seem right).</li>
-      <li><strong>Diagnose.</strong> Identify which layer failed. Was the instruction unclear (prompt)? Was information missing (context)? Were the wrong tradeoffs made (intent)? Was a risk ignored (judgment)? Is the behavior inconsistent with previous work (coherence)?</li>
-      <li><strong>Re-enter</strong> at the specific layer that needs correction. Not always the prompt. Often the fix is adding a file to context, clarifying a priority, or defining an uncertainty protocol, none of which involve changing the prompt at all.</li>
+      <li><strong>Evaluate.</strong> Evaluation detects a failure, autonomously (tests fail) or through human review.</li>
+      <li><strong>Diagnose.</strong> Five questions, asked from the bottom layer up: see the figure below.</li>
+      <li><strong>Re-enter</strong> at the layer of the lowest question answered yes. A failure can have several causes; the lowest is repaired first, because a defect low in the stack can mask or mimic one above it.</li>
+      <li><strong>If all five answers are no,</strong> run the paraphrase-sensitivity test on the artifact: if meaning-preserving rewording moves the behavior, the failure was in how the artifact spoke and not in what it said: a misfiled failure.</li>
     </ol>
-    <div class="prose" style="margin-top:18px"><p>The resulting skill is <strong>mode fluency</strong>: recognizing which layer is failing and intervening at the right level. Most AI frustration comes from trying to fix context problems with better prompts, or judgment problems with more context.</p></div>
+    <figure class="attr-fig" aria-labelledby="attr-cap">
+      <p class="af-box af-edge sys">Evaluation detects a failure</p>
+      <span class="af-down" aria-hidden="true"></span>
+      <div class="af-box af-qs">
+        <p class="af-head sys"><span>Layer attribution</span> <span class="af-note">re-enter at the lowest yes</span></p>
+        <ol class="af-list">
+          <li><span>Instruction unclear or incomplete?</span> <span class="af-l sys">prompt</span></li>
+          <li><span>Information missing, stale or irrelevant?</span> <span class="af-l sys">context</span></li>
+          <li><span>Tradeoff or priority resolved wrongly?</span> <span class="af-l sys">intent</span></li>
+          <li><span>Risk or uncertainty left unflagged?</span> <span class="af-l sys">judgment</span></li>
+          <li><span>Inconsistent with other agents or with earlier work?</span> <span class="af-l sys">coherence</span></li>
+        </ol>
+      </div>
+      <span class="af-down" aria-hidden="true"></span>
+      <p class="af-tag sys">all five no</p>
+      <div class="af-box"><p class="sys">Paraphrase-sensitivity test</p><p>Does behavior change when only the wording does?</p></div>
+      <div class="af-split">
+        <div><span class="af-down" aria-hidden="true"></span><p class="af-tag sys">yes</p><div class="af-box af-sub"><p class="sys">Lexical substrate</p><p>reword the artifact</p></div></div>
+        <div><span class="af-down" aria-hidden="true"></span><p class="af-tag sys">no</p><div class="af-box"><p class="sys">Harness</p><p>or the limits of the model</p></div></div>
+      </div>
+      <span class="af-down" aria-hidden="true"></span>
+      <p class="af-box af-edge">Repair there, or work around the model, then evaluate again</p>
+      <figcaption class="source-note" id="attr-cap">Layer attribution.</figcaption>
+    </figure>
+    <div class="prose" style="margin-top:18px"><p>The substrate comes last in this order on purpose, because we expect most failures to be content failures at their proper layer.</p><p>The resulting skill is <strong>mode fluency</strong>: recognizing which layer is failing and intervening at the right level. Much AI frustration, in our experience, comes from trying to fix context problems with better prompts, or judgment problems with more context.</p></div>
   </div>
 </section>
 
@@ -156,7 +192,7 @@
   <div class="wrap">
     <p class="sys section-tag"><span class="num">§4</span> component_map</p>
     <h2 id="map-title">The components in detail</h2>
-    <p class="source-note">From the Component Reference Map, March 2026.</p>
+    <p class="source-note">Drawn from the Component Reference Map and the paper.</p>
     <div class="ruled-grid two">
 <article id="prompt" aria-labelledby="c-prompt">
   <p class="card-tag"><span class="num">Layer 1</span></p>
@@ -180,7 +216,7 @@
     <dt>Governs</dt><dd>What to know</dd>
     <dt>Scope</dt><dd>Per-system</dd>
     <dt>Characteristic artifacts</dt><dd>State files, context documents, retrieval systems, memory stores, compression protocols</dd>
-    <dt>Failure signature</dt><dd>Informed incompetence: good instructions, wrong or missing information</dd>
+    <dt>Failure signature</dt><dd>Informed incompetence: good instructions, missing, stale or irrelevant information</dd>
   </dl>
   <p class="aside-line">The human feels like they are working with someone who follows instructions perfectly but has some sort of troublesome amnesia.</p>
 </article>
@@ -188,7 +224,7 @@
   <p class="card-tag"><span class="num">Layer 3</span></p>
   <h3 id="c-intent">Intent Engineering</h3>
   <p class="q-line">What to want while doing</p>
-  <p>The discipline of making what humans know (goals, values, tradeoffs, decision boundaries) explicit, structured, and machine-actionable.</p>
+  <p>The discipline of making organizational purpose (goals, values, tradeoffs, decision boundaries) explicit, structured, and machine-actionable.</p>
   <dl class="facts">
     <dt>Governs</dt><dd>What to want</dd>
     <dt>Scope</dt><dd>Per-organization</dd>
@@ -206,7 +242,7 @@
     <dt>Governs</dt><dd>What to doubt</dd>
     <dt>Scope</dt><dd>Continuous</dd>
     <dt>Characteristic artifacts</dt><dd>Uncertainty protocols, scope boundaries, pre-implementation checkpoints, escalation conditions</dd>
-    <dt>Failure signature</dt><dd>Confident wrongness: high metric performance, progressive real-world drift</dd>
+    <dt>Failure signature</dt><dd>Confident wrongness at scale: steady, efficient operation on assumptions that no longer hold</dd>
   </dl>
   <p class="aside-line">It hits every metric. It violates no explicit boundary. And it is steadily drifting into territory where its technically correct actions are producing strategically harmful outcomes.</p>
 </article>
@@ -214,14 +250,14 @@
   <p class="card-tag"><span class="num">Layer 5</span></p>
   <h3 id="c-coherence">Coherence Engineering</h3>
   <p class="q-line">What to become while doing</p>
-  <p>The discipline of ensuring that a multi-agent ecosystem produces emergent behavior consistent with the overarching purpose of the system, even when individual agents are operating correctly within their own scope.</p>
+  <p>The discipline of ensuring that an ensemble of decisions, whether many agents make them at once or one agent makes them across many sessions, produces emergent behavior consistent with the overarching purpose of the system, even when individual agents are operating correctly within their own scope.</p>
   <dl class="facts">
     <dt>Governs</dt><dd>What to become</dd>
     <dt>Scope</dt><dd>Per-ecosystem</dd>
     <dt>Characteristic artifacts</dt><dd>Behavioral guidelines, inter-agent protocols, system-level monitoring, architectural principles</dd>
-    <dt>Failure signature</dt><dd>Collective drift: each agent correct, collective behavior wrong</dd>
+    <dt>Failure signature</dt><dd>Collective drift: every agent passes its own audit and the system moves somewhere nobody chose</dd>
   </dl>
-  <p class="aside-line">Auditing any single agent shows correct behavior. The problem exists only at the system level.</p>
+  <p class="aside-line">Auditing any single decision shows correct behavior. The problem exists only at the system level.</p>
 </article>
 <article id="evaluation" aria-labelledby="c-evaluation">
   <p class="card-tag"><span class="num">Meta-function</span></p>
@@ -249,6 +285,21 @@
   </dl>
   <p class="aside-line">The harness is the kitchen; the layers are the recipe. A better kitchen doesn&#x27;t change the recipe, but it changes what&#x27;s feasible.</p>
 </article>
+<article id="lexical" aria-labelledby="c-lexical">
+  <p class="card-tag"><span class="num">Substrate</span></p>
+  <h3 id="c-lexical">Lexical Engineering</h3>
+  <p class="q-line">How to say it</p>
+  <p>The discipline of choosing the exact surface form (the words, phrasings, framings, and formats) of every artifact an AI system reads, given that the intended meaning is already fixed.</p>
+  <dl class="facts">
+    <dt>Governs</dt><dd>How to say it</dd>
+    <dt>Scope</dt><dd>Every artifact of every layer</dd>
+    <dt>Characteristic artifacts</dt><dd>Controlled project lexicon, bound force vocabulary (RFC 2119), constraints block, paraphrase-sensitivity records</dd>
+    <dt>Failure signature</dt><dd>Misfiled failure: all five attribution answers are no, yet the output changes when only the wording changes</dd>
+    <dt>Boundary test</dt><dd>If a competent human reader would take two versions of an artifact as the same request and the outcome being scored still differs between them, the cause is lexical; if the reader would take them as different requests, the change belongs to a layer.</dd>
+    <dt>Instruments, in suggested order of use</dt><dd><ol class="inst-list"><li>Definition-first drafting</li><li>Controlled project lexicon</li><li>Speech-act typing</li><li>Positive-phrasing conversion</li><li>Near-synonym and connotation check</li><li>Register pinning</li><li>Frame audit</li><li>Elicitation normalization</li><li>Paraphrase-sensitivity test</li></ol></dd>
+  </dl>
+  <p class="aside-line">The human feels like they said exactly the right thing and were heard saying something slightly different.</p>
+</article>
 
     </div>
   </div>
@@ -259,16 +310,17 @@
     <p class="sys section-tag"><span class="num">§5</span> fractal</p>
     <h2 id="fractal-title">The fractal property</h2>
     <div class="prose">
-    <p>The same five-layer structure applies at every scale of human-machine collaboration (a property Nate B. Jones identified).</p>
+    <p>Nate B. Jones observes that the progression is fractal: it recurs at different scales. In our reading, the same five-layer structure applies at every scale of human-machine collaboration.</p>
     <ul class="clean">
       <li><strong>Individual:</strong> how you instruct an AI tool, what personal context you provide, what your goals and values are, whether you notice when your approach stops working, and how your various AI tools work together rather than in isolation.</li>
       <li><strong>Team:</strong> how the team prompts shared AI tools, what organizational data those tools access, what team objectives they serve, whether the team detects when AI outputs are drifting, and how multiple AI-augmented workflows interact.</li>
       <li><strong>Organization:</strong> the enterprise prompt libraries and standards, the data and knowledge architecture, the strategic AI governance framework, the feedback systems that detect misalignment, and the ecosystem management that keeps hundreds of AI deployments coherent rather than contradictory.</li>
     </ul>
-    <p>The individual who masters intent engineering for their personal workflow is developing the exact skills needed to build organizational intent architecture.</p>
+    <p><a href="https://doi.org/10.5281/zenodo.24692534">The paper</a> proposes that the property extends to the substrate: the wording of one prompt, a team&#x27;s shared vocabulary, and the terminology governance of an organization whose documents are read by machines.</p>
+    <p>If the property holds, the individual who masters intent engineering for their personal workflow is developing the skills needed to build organizational intent architecture.</p>
     <h3>Where the regress stops</h3>
-    <p>Why five layers and not fifteen? Each layer works at a higher level of abstraction than the one below it, and abstraction has diminishing returns. Coherence is the top. The next layer up would ask how the whole human-AI civilization stays aligned with human flourishing, and at that level the problem is no longer engineering. It is politics, ethics and philosophy: democratic governance, moral philosophy and institutional design.</p>
-    <p>The same limit stops the regress. If judgment monitors intent, what monitors judgment? If coherence governs the agents, what governs the coherence framework? A human, or a human institution, that says: &ldquo;This is what we value. This is what we are willing to be held accountable for. This is the foundation on which everything else rests.&rdquo; That foundation cannot be automated without circularity, because the question &ldquo;what should we ultimately value?&rdquo; is constitutive of human agency itself. The stack ends at coherence; the regress ends with people.</p>
+    <p>Why five layers rather than more? Each layer works at a higher level of abstraction than the one below it, and abstraction has diminishing returns. We suggest the sequence ends at coherence for a reason: the next layer up would ask how the whole human-AI civilization stays aligned with human flourishing, and at that level the problem is no longer engineering. It is politics, ethics and philosophy: democratic governance, moral philosophy and institutional design.</p>
+    <p>The same limit stops the regress. If judgment monitors intent, what monitors judgment? If coherence governs the agents, what governs the coherence framework? A human, or a human institution, that says: &ldquo;This is what we value. This is what we are willing to be held accountable for. This is the foundation on which everything else rests.&rdquo; That foundation, we argue, cannot be automated without circularity, because the question &ldquo;what should we ultimately value?&rdquo; is constitutive of human agency itself. The stack ends at coherence; the regress ends with people.</p>
   </div>
   </div>
 </section>
@@ -279,10 +331,10 @@
     <h2 id="docs-title">The two protocol documents</h2>
     <div class="doc-links">
       <a class="doc-link" href="https://github.com/hjasanchez/agentic-engineering/blob/main/AI-Human-Stack-Agent-Audit-Protocol.md"><span class="sys">github &middot; for your agent</span><strong>AI-Human Stack Agent Audit Protocol</strong><span>For your agent to run against your system.</span></a>
-      <a class="doc-link" href="https://github.com/hjasanchez/agentic-engineering/blob/main/AI-Human-Stack-Component-Reference-Map.md"><span class="sys">github &middot; for humans</span><strong>AI-Human Stack Component Reference Map</strong><span>What each component looks like when implemented, maturity levels, and an architecture comparison template.</span></a>
+      <a class="doc-link" href="https://github.com/hjasanchez/agentic-engineering/blob/main/AI-Human-Stack-Component-Reference-Map.md"><span class="sys">github &middot; for humans</span><strong>AI-Human Stack Component Reference Map</strong><span>What each of the five layers and two meta-functions looks like when implemented, maturity levels, and an architecture comparison template.</span></a>
     </div>
-    <div class="prose" style="margin-top:20px"><p>The full documents: <a href="https://github.com/hjasanchez/agentic-engineering/blob/main/The%20AI-Human%20Engineering%20Stack.pdf">The AI-Human Engineering Stack (PDF)</a> and its companion, <a href="https://github.com/hjasanchez/agentic-engineering/blob/main/The%20Complete%20Guide%20to%20Specifying%20Work%20for%20AI.pdf">The Complete Guide to Specifying Work for AI (PDF)</a>.</p><p>The paper: <a href="https://doi.org/10.5281/zenodo.24692534">The AI-Human Engineering Stack: Five Layers, Two Meta-Functions and a Lexical Substrate for Directing Agentic Work</a> (preprint, November 2026). It adds a lexical substrate under the five layers, the wording of every artifact, and eight hypotheses, each with the result that would count against it.</p></div>
-    <p class="source-note">Text on this page is drawn from <em>The AI-Human Engineering Stack</em> and the <em>Component Reference Map</em> (Henrique Jr. Sanchez, March 2026). Two failure signatures, misdirected capability and collective drift, carry the names used in the paper.</p>
+    <div class="prose" style="margin-top:20px"><p>The full documents: <a href="https://github.com/hjasanchez/agentic-engineering/blob/main/The%20AI-Human%20Engineering%20Stack.pdf">The AI-Human Engineering Stack (PDF)</a> and its companion, <a href="https://github.com/hjasanchez/agentic-engineering/blob/main/The%20Complete%20Guide%20to%20Specifying%20Work%20for%20AI.pdf">The Complete Guide to Specifying Work for AI (PDF)</a>.</p><p>The paper: <a href="https://doi.org/10.5281/zenodo.24692534">The AI-Human Engineering Stack: Five Layers, Two Meta-Functions and a Lexical Substrate for Directing Agentic Work</a> (preprint, November 2026). It is the short, citable statement of the framework, and it has eight hypotheses, each with the result that would count against it.</p></div>
+    <p class="source-note">Text on this page is drawn from <em>The AI-Human Engineering Stack</em> and the <em>Component Reference Map</em> (Henrique Jr. Sanchez, 2026).</p>
   </div>
 </section>
 </main>
@@ -293,9 +345,9 @@
       <p class="sys ticker-head" id="ticker-title"><span class="prompt-glyph">&gt;</span> cat build.log <span class="dim">&mdash; colophon. Built by an AI agent from my written briefs; this is its own log, unedited.</span></p>
       <ol class="sys ticker-lines" id="ticker-lines">
         <li>build: 9 pages, 16 files; plain HTML, CSS and JS; frameworks 0; libraries 0; external scripts 0</li>
-        <li>size: 329,675 bytes deployable, fonts excluded (budget 900,000)</li>
-        <li>qa 2026-11-30: 72 headless Chromium loads (9 pages × 390/1280 × light/dark × motion on/off); console errors 0; failed requests 0; horizontal overflow 0</li>
-        <li>a11y: 3,764 text elements scanned per theme; lowest contrast 5.23:1 light, 6.07:1 dark (floor 4.5)</li>
+        <li>size: 339,471 bytes deployable, fonts excluded (budget 900,000)</li>
+        <li>qa 2026-12-02: 72 headless Chromium loads (9 pages × 390/1280 × light/dark × motion on/off); console errors 0; failed requests 0; horizontal overflow 0</li>
+        <li>a11y: 3,890 text elements scanned per theme; lowest contrast 5.23:1 light, 6.07:1 dark (floor 4.5)</li>
         <li>diagnostic: 26,880 of 26,880 answer combinations return a result; 32 paths driven through the UI</li>
         <li>checks: 97 of 97 passed; report in _qa/qa-report.md</li>
       </ol>

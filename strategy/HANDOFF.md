@@ -111,8 +111,11 @@ answers/README/offer https://claude.ai/artifact/8GfCvf7a8Kxq1VvVsGxT7W
    Vishnyakova (arXiv 2603.09619, 10 Mar 2026), Gartin & Hagerty (2026). Open: (a) no data; a small two-rater coding of public agent
    failure traces (H1, H2) would answer the reviewers' main criticism; Henrique declined a pilot on 2026-11-27 and may revisit.
    (b) When SSRN approves, add its link beside the DOI on the stack page and in the README. (c) Henrique's LinkedIn post about the paper
-   (drafts given 2026-11-30; posting is his). (d) The site's stack page still presents the March 2026 text: it has no lexical substrate,
-   membership tests or layer attribution. Bringing it up to the paper is a content decision for Henrique.
+   (drafts given 2026-11-30; posting is his). (d) The site's stack page is updated to the paper on the preview branch `preview/stack-page-paper` (2026-12-02; briefs W39, W40,
+   W39b): substrate band in the diagram, three kinds of component, layer attribution figure, an eighth component card, 2,458 words in
+   main (was 1,847). Blind review 22 findings (0 high), 16 applied; site QA gate 97/97. Draft PR open, not merged: Henrique checks it
+   first. Noticed, not changed: index.html and matrix.html still count seven components; the Reference Map, the Audit Protocol and the
+   skill do not know the substrate, and the map and skill say "Confident wrongness" where the paper and the page say "at scale".
 1. **Stack document, November 2026 edition: published in the repo (2026-12-02).** Henrique read the aligned draft and approved the
    upload. Root `The AI-Human Engineering Stack.pdf` is now this edition (36 pages; the March 2026 PDF is in git history, last at commit
    aa4e2ea), `The-AI-Human-Engineering-Stack.md` is its source and `figures/` holds the three figures (PNG, with the two SVG sources). The
@@ -121,7 +124,7 @@ answers/README/offer https://claude.ai/artifact/8GfCvf7a8Kxq1VvVsGxT7W
    review and change log are in `strategy/drafts/`. Still open for Henrique: the context-rot "half of the context limit" point has no
    source (worded as a rule of thumb; the Figure 2 image still prints ~100K); the STE word count was dropped as unchecked; author name
    "Henrique Jr. Sanchez" on the document against "Henrique Sanchez" on the paper. `agentic_loop.jpg` and `agenticengineering.jpg` are still
-   at the root, no longer linked from the README. The site's stack page still presents the March text (item 0 d).
+   at the root, no longer linked from the README. The site's stack page: see item 0 d.
 2. **First harness kit shipped (PR #12), not announced:** `kits/ops-three-quotes/`. Two known check gaps are stated in its README (prose figures only
    loosely checked; a request line mapped to the wrong quote line passes if figures copy cleanly). Next: one design partner (an SME ops manager)
    runs it on two redacted past quote sets; then announce it with the skill. Finance is the second kit.
@@ -139,7 +142,8 @@ answers/README/offer https://claude.ai/artifact/8GfCvf7a8Kxq1VvVsGxT7W
    five-post series are still to draft. YouTube playlist + learn-page link.
 7. **Trademark:** R9 sanity check done; a lawyer's search only if he wants to register.
 8. **Workflow teardown** as the first one-off service: one-page offer and intake form, prices by email only.
-9. **Next content:** AI 501 as previewed; the 90-day plan in STRATEGY_BRIEF.md §3.5.
+9. **Next content:** AI 501 and 601: Henrique is finishing both himself (said 2026-12-02) and will say when they are ready to go on the
+   site and GitHub; do nothing on them until then. The 90-day plan is in STRATEGY_BRIEF.md §3.5.
 ## 6. How we worked (keep these conventions)
 - **Orchestrator thin, agents do bulk work.** Every delegated task got a written brief in `strategy/briefs/` (Minimal Viable Spec or PRD: inputs by path, exact output path, binary acceptance criteria, non-goals, uncertainty policy, budget, tier, "no helpers"). Agents write to disk and return ≤15 lines. Important artefacts get a **blind review** by a fresh agent that did not build them, then a fix pass by the builder, then the orchestrator verifies deterministically (greps, tests, contrast scans) before committing.
 - **Save early.** One run of three builders was lost to a cloud worker restart before any file was saved. Builders now write a working file within 15 minutes and keep a STATUS.md.

@@ -582,6 +582,21 @@ html:not(.js) .sc-stage { display: none; }
   .sd-fig { grid-template-columns: var(--evw) minmax(0, 1fr) var(--rw) 290px; }
   .sd-key { grid-row: 2 / 5; grid-column: 4; align-self: center; margin: 0 0 0 calc(var(--fp) + 22px); gap: 14px; }
 }
+/* the lexical substrate band (W39): first row, same width as Prompt, shaded with a double border. Its text sits either
+   side of the centre line, where the user's line (.sd-thru) passes through it up to Prompt. */
+.sd-sub { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: 26px; align-items: center; border: 3px double var(--dim); border-radius: 8px; background: var(--bg-2); }
+.sd-sub .sd-name { grid-column: 1; grid-row: 1; text-align: right; }
+.sd-sub .sd-q { grid-column: 2; grid-row: 1; margin-top: 0; text-align: left; }
+.sd-sub .sd-meta { grid-column: 2; text-align: left; }
+.sd-subrow .sd-link .sd-a-r { top: calc(50% - 4.5px); }
+.sd-thru { position: absolute; left: calc(50% - 4.5px); top: calc(-1 * var(--lg)); bottom: 0; width: 9px; }
+.sd-a-up.sd-shaft { clip-path: inset(0 calc(50% - .75px)); }
+.sd-k-sub { height: 14px; border: 3px double var(--dim); border-radius: 4px; background: var(--bg-2); }
+.stackdiag.is-live .sd-subrow .sd-link::after { animation-delay: -1.3s; }
+@media (min-width: 720px) {
+  .sd-sub .sd-q { grid-column: 1; grid-row: 2; margin-top: 3px; text-align: right; }
+  .sd-sub .sd-meta { grid-row: 1 / 3; margin-top: 0; }
+}
 .loop-fig { margin: 28px 0 8px; max-width: 560px; }
 .loop-fig svg { width: 100%; height: auto; }
 .loop-fig .lp-node { fill: var(--surface); stroke: var(--human); stroke-width: 1.5; }
@@ -593,6 +608,28 @@ html:not(.js) .sc-stage { display: none; }
 .steps { counter-reset: s; list-style: none; padding: 0; margin: 18px 0 0; }
 .steps li { counter-increment: s; position: relative; padding: 10px 0 10px 44px; border-top: 1px solid var(--line-soft); }
 .steps li::before { content: counter(s, decimal-leading-zero); position: absolute; left: 0; top: 12px; font-family: var(--mono); font-size: 0.8125rem; color: var(--human); }
+/* stack §3: layer attribution figure (W39). Plain HTML boxes and CSS arrows, after the loop figure's palette. */
+.attr-fig { margin: 28px 0 8px; max-width: 560px; display: flex; flex-direction: column; }
+.attr-fig p { margin: 0; }
+.af-box { border: 1px solid var(--dim); background: var(--surface); padding: 9px 14px; text-align: center; color: var(--ink-2); }
+.af-box .sys { color: var(--ink); text-transform: lowercase; }
+.af-edge { align-self: center; border: 1.5px solid var(--human); color: var(--ink); padding: 8px 18px; }
+.af-qs { padding: 0; text-align: left; }
+.af-head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 2px 12px; padding: 8px 14px; border-bottom: 1px solid var(--line); }
+.af-head .af-note { color: var(--dim); }
+.af-list { list-style: none; margin: 0; padding: 0 14px; }
+.af-list li { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; margin: 0; padding: 7px 0; border-top: 1px solid var(--line-soft); }
+.af-list li:first-child { border-top: 0; }
+.af-list .af-l { flex: none; color: var(--human); }
+.af-down { display: block; align-self: center; flex: none; width: 9px; height: 24px; background: var(--ink-2); clip-path: polygon(calc(50% - .75px) 0, calc(50% + .75px) 0, calc(50% + .75px) calc(100% - 7px), 100% calc(100% - 7px), 50% 100%, 0 calc(100% - 7px), calc(50% - .75px) calc(100% - 7px)); }
+.af-tag { align-self: center; color: var(--dim); font-size: 0.75rem; margin: 2px 0 6px; }
+.af-split { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.af-split > div { display: flex; flex-direction: column; }
+.af-split .af-box { flex: 1 1 auto; }
+.af-sub { border: 3px double var(--dim); border-radius: 8px; background: var(--bg-2); }
+.attr-fig figcaption { margin-top: 12px; }
+.inst-list { margin: 4px 0 0; padding-left: 1.6em; }
+.inst-list li { margin: 0; }
 .doc-links { margin-top: 18px; display: grid; gap: 10px; }
 .doc-link { display: block; border: 1px solid var(--line); padding: 14px 16px; text-decoration: none; background: var(--surface); }
 .doc-link:hover { border-color: var(--human); }
