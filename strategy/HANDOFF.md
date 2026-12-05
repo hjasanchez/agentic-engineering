@@ -144,6 +144,11 @@ answers/README/offer https://claude.ai/artifact/8GfCvf7a8Kxq1VvVsGxT7W
 8. **Workflow teardown** as the first one-off service: one-page offer and intake form, prices by email only.
 9. **Next content:** AI 501 and 601: Henrique is finishing both himself (said 2026-12-02) and will say when they are ready to go on the
    site and GitHub; do nothing on them until then. The 90-day plan is in STRATEGY_BRIEF.md §3.5.
+10. **Conference talk on the Stack (2026-12-05):** AI Engineer Europe 2027 (London, 17–19 Feb) call for speakers closes 31 Dec 2026,
+    23:59 PT (1 Jan 08:59 in Sweden), three submissions per user, about 10% accepted in 2026 by the organisers' own figure. A proposal is
+    drafted in `strategy/drafts/aie-europe-2027/cfp-draft.md` (git-ignored): "Stop Rewriting the Prompt: Layer Attribution for Agent
+    Failures", 18-minute breakout, with Mode Fluency as the company. Not submitted, no account created: the account, email, phone,
+    headshot and the submit are Henrique's. The weak point is the same as the paper's (no data of our own; see item 0 a).
 ## 6. How we worked (keep these conventions)
 - **Orchestrator thin, agents do bulk work.** Every delegated task got a written brief in `strategy/briefs/` (Minimal Viable Spec or PRD: inputs by path, exact output path, binary acceptance criteria, non-goals, uncertainty policy, budget, tier, "no helpers"). Agents write to disk and return ≤15 lines. Important artefacts get a **blind review** by a fresh agent that did not build them, then a fix pass by the builder, then the orchestrator verifies deterministically (greps, tests, contrast scans) before committing.
 - **Save early.** One run of three builders was lost to a cloud worker restart before any file was saved. Builders now write a working file within 15 minutes and keep a STATUS.md.
