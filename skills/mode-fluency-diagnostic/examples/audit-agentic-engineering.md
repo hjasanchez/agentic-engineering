@@ -125,7 +125,7 @@ and what is the most common correction? Which of the 2026-10-22 decisions has an
 acceptance, uncertainty across 21 files.
 
 ## What next
-> **What next.** Everything behind this diagnosis is free: the AI @ Workplace videos (101–401) and the Stack, Stances and
+> **What next.** Everything behind this diagnosis is free: the AI @ Workplace videos (101–601) and the Stack, Stances and
 > Specifying guides at https://github.com/hjasanchez/agentic-engineering. Re-run this diagnostic in 30 days and compare.
 > If you would rather have a human run it with your team, Henrique offers a paid Mode Fluency Assessment:
 > https://www.linkedin.com/in/henriquejsanchez

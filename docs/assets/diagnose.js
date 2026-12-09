@@ -234,6 +234,10 @@
   "401": {
    "title": "AI 401 @ Workplace",
    "url": "https://youtu.be/p6nMtu7iH1g"
+  },
+  "501": {
+   "title": "AI 501 @ Workplace",
+   "url": "https://youtu.be/t5IAq8ljyhQ"
   }
  }
 };
@@ -310,7 +314,10 @@
     if (ans.experience === "new") { level = "101"; why = "You are new to these tools. 101 covers what LLMs are, how to start prompting, and what to watch out for."; }
     else if (ans.autonomy === "autonomous" || ans.autonomy === "continuous") {
       level = "401"; why = "You are handing over work you don't watch. 401 is about the harness: instruction files, permissions, scripts, checks and hooks that let something work while you are not between the turns.";
-      if (ans.autonomy === "continuous") why += " AI 501 (local agents, going hands-free) is the next level, coming.";
+      if (ans.autonomy === "continuous") {
+        if (ans.experience === "agents") { level = "501"; why = "The work runs while you are away. 501 is about what has to be written down before you walk away: what done means, what it may decide alone, when it stops, and what it costs. It builds on the harness from 401; watch that first if you have not built one."; }
+        else why += " AI 501, on going hands-free, is the level after it.";
+      }
     }
     else if (s.layers.indexOf("harness") !== -1) {
       level = "401"; why = "The Executor stance leans on the harness. You still watch most of this task today; 401 shows how to build the checks (instruction files, permissions, scripts, hooks) before you stop watching.";

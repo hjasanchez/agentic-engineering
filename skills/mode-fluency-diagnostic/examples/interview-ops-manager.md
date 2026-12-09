@@ -109,7 +109,7 @@ Intent stays ❌; the disagreement is recorded here.
 The agent's actual configuration, how often its summaries are wrong, and the shift leads' own usage.
 
 ## What next
-> **What next.** Everything behind this diagnosis is free: the AI @ Workplace videos (101–401) and the Stack, Stances and
+> **What next.** Everything behind this diagnosis is free: the AI @ Workplace videos (101–601) and the Stack, Stances and
 > Specifying guides at https://github.com/hjasanchez/agentic-engineering. Re-run this diagnostic in 30 days and compare.
 > If you would rather have a human run it with your team, Henrique offers a paid Mode Fluency Assessment:
 > https://www.linkedin.com/in/henriquejsanchez
