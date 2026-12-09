@@ -104,7 +104,14 @@ answers/README/offer https://claude.ai/artifact/8GfCvf7a8Kxq1VvVsGxT7W
     in their file names, unlike 201–401). learn.html has both cards and a second loop band ("In 501: it starts without you…"); index,
     work, the README and the skill's closing line now say 101 to 601. The site diagnostic recommends 501 when the answers are
     "I use agents" and "Continuous"; every other path is unchanged. Blind review (brief W41): 0 high, 0 medium, 4 low, all applied; the essay keeps "101 to 401" in its buttons sentence, because 501 and 601 teach purpose. Findings in
-    strategy/site-review/review-2026-12-09-501-601.md. Site QA gate 97/97, skill tests 4/4.
+    strategy/site-review/review-2026-12-09-501-601.md. Site QA gate 97/97, skill tests 4/4. Merged as PR #20 and live on modefluency.com (checked 2026-12-09).
+16. **2026-12-09 (later):** Henrique's summary of the whole series, "AI @ Workplace: the six modules in one document" (34 pages),
+    published as a PDF in the repo root (`AI @ Workplace - distilled.pdf`) and on the site at
+    https://modefluency.com/ai-at-workplace-distilled.pdf (the link for his LinkedIn post on AI 601); one line on the learn page and one
+    under the README table point to it. The two PDFs are the same file: his Word source (`AI @ Workplace - distilled.docx`, local, not
+    committed) converted with LibreOffice (`soffice --headless --convert-to pdf`); after any edit, convert again and replace both.
+    The QA gate's file and byte inventory now leaves out PDFs under `docs/` (downloads, not page weight). The pen-name surname is gone
+    from `strategy/site-review/prelaunch-review-2026-10-25.md`; the repo's text has no hit left (git history and the published PDFs keep it).
 
 ## 5. What is left (suggested order)
 0. **Preprint published (2026-11-30):** https://doi.org/10.5281/zenodo.24692534 (Zenodo, preprint, CC BY-SA 4.0; the concept DOI for all
