@@ -104,7 +104,7 @@ answers/README/offer https://claude.ai/artifact/8GfCvf7a8Kxq1VvVsGxT7W
     in their file names, unlike 201–401). learn.html has both cards and a second loop band ("In 501: it starts without you…"); index,
     work, the README and the skill's closing line now say 101 to 601. The site diagnostic recommends 501 when the answers are
     "I use agents" and "Continuous"; every other path is unchanged. Blind review (brief W41): 0 high, 0 medium, 4 low, all applied; the essay keeps "101 to 401" in its buttons sentence, because 501 and 601 teach purpose. Findings in
-    strategy/site-review/review-2026-12-09-501-601.md. Site QA gate 97/97, skill tests 4/4.
+    strategy/site-review/review-2026-12-09-501-601.md. Site QA gate 97/97, skill tests 4/4. Merged as PR #20 and live on modefluency.com (checked 2026-12-09).
 
 ## 5. What is left (suggested order)
 0. **Preprint published (2026-11-30):** https://doi.org/10.5281/zenodo.24692534 (Zenodo, preprint, CC BY-SA 4.0; the concept DOI for all
