@@ -10,7 +10,7 @@ Pick the door that fits you today.
 
 | If you… | Start with | Time |
 |---|---|---|
-| use ChatGPT, Claude, Gemini or Copilot and want to get reliably better | **[AI @ Workplace](#learn-ai--workplace)**, the video series, from 101 onwards | 20–85 min per level |
+| use ChatGPT, Claude, Gemini or Copilot and want to get reliably better | **[AI @ Workplace](#learn-ai--workplace)**, the video series, six levels from 101 to 601 | 20–95 min per level |
 | want to know what is actually going wrong in how you (or your team) work with AI | **[The Mode Fluency Diagnostic](#diagnose-run-it-with-your-own-agent)**, run with your own AI | 10 min interview, or a full audit |
 | build agents, workflows or custom bots | **[The frameworks](#understand-the-frameworks)**: the Stack and the guide to specifying work | an evening |
 
@@ -24,8 +24,8 @@ A video series that assumes you already know how to do your job and teaches you 
 | **201** | regular chatbot users | prompt systems, workflows, task decomposition, quality control | [video](https://www.youtube.com/watch?v=WVDDf8IlG6E) | [PDF](AI%20201%20%40%20Workplace%202026.pdf) · [templates](https://drive.google.com/drive/folders/1bltRycYpeBnKVlTjlSZhwFEI1KKc-bRe) |
 | **301** | advanced users | custom bots, context engineering, from chatbots to agents, the eval mindset | [video](https://youtu.be/R2p5aFcb0lY) | [PDF](AI%20301%20%40%20Workplace%202026.pdf) |
 | **401** | agent users | the agent harness, deterministic tools, skills and MCP, loops, the translation barrier | [video](https://youtu.be/p6nMtu7iH1g) | [PDF](AI%20401%20%40%20Workplace%202026.pdf) |
-| 501 | *coming* | going hands-free: loops and graphs, inner vs outer loop, keeping costs in check, local inference | | |
-| 601 | *coming* | many agents at once: orchestration, nested subagents, lights-on vs lights-off operation, uneven model ability | | |
+| **501** | agent users going hands-free | workflows, loops and goals, what to write down before you walk away, tokenomics, local inference, diagnostic questions | [video](https://youtu.be/t5IAq8ljyhQ) | [PDF](AI%20501%20%40%20Workplace.pdf) |
+| **601** | agent users adding more agents | when more agents help, orchestration patterns, lights on vs lights off, jagged models, keeping many parts to one purpose | [video](https://youtu.be/OTdUoiUhgwA) | [PDF](AI%20601%20%40%20Workplace.pdf) |
 
 ## Diagnose: run it with your own agent
 

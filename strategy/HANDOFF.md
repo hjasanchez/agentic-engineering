@@ -41,7 +41,7 @@ modefluency/
     strategy/                    STRATEGY_BRIEF.md, OFFER_BRAINSTORM.md, HANDOFF.md (this file; the older 2026-10-21 handoff is in git history), research/R1–R6 + Archetypes v3, qa/ (site_qa.py, the QA gate), site-review/,
                                  naming/ (N1–N4 + NAMING_ROUND2.md), design-directions/ (A, B, C single pages + DR_design_principles_2026.md),
                                  briefs/ (every agent spec, W1–W11), skill-review/ (blind reviews + EVAL_RERUN_2026-10-25.md)
-    (original files: the 4 AI@Workplace PDFs, the two guide PDFs, the two protocol .md files, two diagrams)
+    (original files: the 6 AI@Workplace PDFs, the two guide PDFs, the two protocol .md files, two diagrams)
   workspace/                     the cloud working folder: same content as strategy/ plus site/ (first prototype), site-c/ (= docs/),
                                  design-directions/, deliverables/ (the HTML pages that were published as Claude artifacts,
                                  make_artifact_variant.py), readme/, naming/, research/ (incl. third-party source texts: do NOT commit those)
@@ -99,6 +99,12 @@ answers/README/offer https://claude.ai/artifact/8GfCvf7a8Kxq1VvVsGxT7W
 14. **2026-11-30 to 12-02:** the long Stack document (the v2 draft) aligned with the published paper (W37: 55 changes; blind review W38: 41
     findings; fix pass W37b: 40 applied), read and approved by Henrique, and put in the repo root in place of the March 2026 PDF, with its
     Markdown source and figures.
+15. **2026-12-09:** AI 501 and AI 601 published. Henrique finished both (slides dated 2026-12-07 and 12-08; videos on his channel:
+    501 https://youtu.be/t5IAq8ljyhQ, 1:34:59; 601 https://youtu.be/OTdUoiUhgwA, 1:19:24). The two PDFs are in the repo root (no "2026"
+    in their file names, unlike 201–401). learn.html has both cards and a second loop band ("In 501: it starts without you…"); index,
+    work, the README and the skill's closing line now say 101 to 601. The site diagnostic recommends 501 when the answers are
+    "I use agents" and "Continuous"; every other path is unchanged. Blind review (brief W41): 0 high, 0 medium, 4 low, all applied; the essay keeps "101 to 401" in its buttons sentence, because 501 and 601 teach purpose. Findings in
+    strategy/site-review/review-2026-12-09-501-601.md. Site QA gate 97/97, skill tests 4/4.
 
 ## 5. What is left (suggested order)
 0. **Preprint published (2026-11-30):** https://doi.org/10.5281/zenodo.24692534 (Zenodo, preprint, CC BY-SA 4.0; the concept DOI for all
@@ -111,10 +117,10 @@ answers/README/offer https://claude.ai/artifact/8GfCvf7a8Kxq1VvVsGxT7W
    Vishnyakova (arXiv 2603.09619, 10 Mar 2026), Gartin & Hagerty (2026). Open: (a) no data; a small two-rater coding of public agent
    failure traces (H1, H2) would answer the reviewers' main criticism; Henrique declined a pilot on 2026-11-27 and may revisit.
    (b) When SSRN approves, add its link beside the DOI on the stack page and in the README. (c) Henrique's LinkedIn post about the paper
-   (drafts given 2026-11-30; posting is his). (d) The site's stack page is updated to the paper on the preview branch `preview/stack-page-paper` (2026-12-02; briefs W39, W40,
+   (drafts given 2026-11-30; posting is his). (d) Done: the site's stack page is updated to the paper (branch `preview/stack-page-paper`, 2026-12-02; briefs W39, W40,
    W39b): substrate band in the diagram, three kinds of component, layer attribution figure, an eighth component card, 2,458 words in
-   main (was 1,847). Blind review 22 findings (0 high), 16 applied; site QA gate 97/97. Draft PR open, not merged: Henrique checks it
-   first. Noticed, not changed: index.html and matrix.html still count seven components; the Reference Map, the Audit Protocol and the
+   main (was 1,847). Blind review 22 findings (0 high), 16 applied; site QA gate 97/97. Henrique looked at the preview and approved; merged as PR #19 and live
+   on modefluency.com (checked 2026-12-02). Noticed, not changed: index.html and matrix.html still count seven components; the Reference Map, the Audit Protocol and the
    skill do not know the substrate, and the map and skill say "Confident wrongness" where the paper and the page say "at scale".
 1. **Stack document, November 2026 edition: published in the repo (2026-12-02).** Henrique read the aligned draft and approved the
    upload. Root `The AI-Human Engineering Stack.pdf` is now this edition (36 pages; the March 2026 PDF is in git history, last at commit
@@ -142,8 +148,15 @@ answers/README/offer https://claude.ai/artifact/8GfCvf7a8Kxq1VvVsGxT7W
    five-post series are still to draft. YouTube playlist + learn-page link.
 7. **Trademark:** R9 sanity check done; a lawyer's search only if he wants to register.
 8. **Workflow teardown** as the first one-off service: one-page offer and intake form, prices by email only.
-9. **Next content:** AI 501 and 601: Henrique is finishing both himself (said 2026-12-02) and will say when they are ready to go on the
-   site and GitHub; do nothing on them until then. The 90-day plan is in STRATEGY_BRIEF.md §3.5.
+9. **Next content:** the core series is complete (101–601, see §4 item 15). Open around it: the "Mode Fluency" playlist and channel
+   section on YouTube (Henrique's; then the learn page links the playlist); 601 has no route from the site diagnostic (no question
+   asks about several agents); work.html's workshop line now says "101 to 601 material", which widens the offer by two modules
+   (Henrique to confirm or revert); the skill's references still stop at AI 401. The 90-day plan is in STRATEGY_BRIEF.md §3.5.
+10. **Conference talk on the Stack (2026-12-05):** AI Engineer Europe 2027 (London, 17–19 Feb) call for speakers closes 31 Dec 2026,
+    23:59 PT (1 Jan 08:59 in Sweden), three submissions per user, about 10% accepted in 2026 by the organisers' own figure. A proposal is
+    drafted in `strategy/drafts/aie-europe-2027/cfp-draft.md` (git-ignored): "Stop Rewriting the Prompt: Layer Attribution for Agent
+    Failures", 18-minute breakout, with Mode Fluency as the company. Not submitted, no account created: the account, email, phone,
+    headshot and the submit are Henrique's. The weak point is the same as the paper's (no data of our own; see item 0 a).
 ## 6. How we worked (keep these conventions)
 - **Orchestrator thin, agents do bulk work.** Every delegated task got a written brief in `strategy/briefs/` (Minimal Viable Spec or PRD: inputs by path, exact output path, binary acceptance criteria, non-goals, uncertainty policy, budget, tier, "no helpers"). Agents write to disk and return ≤15 lines. Important artefacts get a **blind review** by a fresh agent that did not build them, then a fix pass by the builder, then the orchestrator verifies deterministically (greps, tests, contrast scans) before committing.
 - **Save early.** One run of three builders was lost to a cloud worker restart before any file was saved. Builders now write a working file within 15 minutes and keep a STATUS.md.
