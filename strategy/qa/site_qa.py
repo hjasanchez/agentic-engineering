@@ -273,6 +273,8 @@ def deployable_files(docs: Path) -> list[Path]:
         rel = p.relative_to(docs).as_posix()
         if rel.startswith("_qa/") or p.name == "STATUS.md":
             continue
+        if p.suffix.lower() == ".pdf":  # hosted documents are downloads, not page weight
+            continue
         out.append(p)
     return out
 
