@@ -107,7 +107,7 @@ answers/README/offer https://claude.ai/artifact/8GfCvf7a8Kxq1VvVsGxT7W
     strategy/site-review/review-2026-12-09-501-601.md. Site QA gate 97/97, skill tests 4/4. Merged as PR #20 and live on modefluency.com (checked 2026-12-09).
 16. **2026-12-09 (later):** Henrique's summary of the whole series, "AI @ Workplace: the six modules in one document" (34 pages),
     published as a PDF in the repo root (`AI @ Workplace - distilled.pdf`) and on the site at
-    https://modefluency.com/ai-at-workplace-distilled.pdf (the link for his LinkedIn post on AI 601); one line on the learn page and one
+    https://modefluency.com/ai-at-workplace-distilled.pdf (short address https://modefluency.com/distilled, a redirect page in `docs/distilled/`, for his LinkedIn post on AI 601); one line on the learn page and one
     under the README table point to it. The two PDFs are the same file: his Word source (`AI @ Workplace - distilled.docx`, local, not
     committed) converted with LibreOffice (`soffice --headless --convert-to pdf`); after any edit, convert again and replace both.
     The QA gate's file and byte inventory now leaves out PDFs under `docs/` (downloads, not page weight). The pen-name surname is gone
