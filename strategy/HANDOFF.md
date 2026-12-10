@@ -115,7 +115,7 @@ answers/README/offer https://claude.ai/artifact/8GfCvf7a8Kxq1VvVsGxT7W
 
 ## 5. What is left (suggested order)
 0. **Preprint published (2026-11-30):** https://doi.org/10.5281/zenodo.24692534 (Zenodo, preprint, CC BY-SA 4.0; the concept DOI for all
-   versions ends in 533). Also submitted to SSRN (their approval pending, licence option "no reuse without permission" because SSRN has no
+   versions ends in 533). Also on SSRN since 2026-12-10: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7772281 (DOI 10.2139/ssrn.7772281; licence option "no reuse without permission" because SSRN has no
    CC BY-SA; the PDF carries the licence) and posted on Academia.edu. Not on PhilPapers (off-topic); arXiv would need an endorser.
    `strategy/drafts/paper/` (git-ignored) holds the published PDF, its source `paper.md`, `build_paper.py`, `check_citations.py`, the briefs,
    the research files (R15 prior art, R16a-e sources and venues, R17 full-text checks) and four reviews. Zenodo locks published files: any
@@ -123,7 +123,7 @@ answers/README/offer https://claude.ai/artifact/8GfCvf7a8Kxq1VvVsGxT7W
    Mode Fluency, the diagnostic is "layer attribution"), no AI-assistance line, author "Henrique Sanchez". Prior art that limits the claims:
    Vishnyakova (arXiv 2603.09619, 10 Mar 2026), Gartin & Hagerty (2026). Open: (a) no data; a small two-rater coding of public agent
    failure traces (H1, H2) would answer the reviewers' main criticism; Henrique declined a pilot on 2026-11-27 and may revisit.
-   (b) When SSRN approves, add its link beside the DOI on the stack page and in the README. (c) Henrique's LinkedIn post about the paper
+   (b) Done 2026-12-10: the SSRN link sits beside the DOI on the stack page and in the README. (c) Henrique's LinkedIn post about the paper
    (drafts given 2026-11-30; posting is his). (d) Done: the site's stack page is updated to the paper (branch `preview/stack-page-paper`, 2026-12-02; briefs W39, W40,
    W39b): substrate band in the diagram, three kinds of component, layer attribution figure, an eighth component card, 2,458 words in
    main (was 1,847). Blind review 22 findings (0 high), 16 applied; site QA gate 97/97. Henrique looked at the preview and approved; merged as PR #19 and live
