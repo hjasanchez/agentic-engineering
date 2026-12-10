@@ -1,6 +1,6 @@
 # AI-Human Engineering Stack — Component Reference Map
 
-**Version:** 1.0 | March 2026  
+**Version:** 1.1 | December 2026 (first published March 2026)  
 **Author:** Henrique Jr. Sanchez  
 **Purpose:** A design reference for comparing architectures against the stack. Not a diagnostic questionnaire — a concrete map of what each component looks like when implemented, at different levels of maturity.
 
@@ -25,10 +25,13 @@ Use this to:
 | Prompt Engineering | What to do | Structured instructions, role definitions, format specs, task decomposition | Per-session | Misdirected capability — plausible output, wrong for the use |
 | Context Engineering | What to know | State files, context documents, retrieval systems, memory stores, compression protocols | Per-system | Informed incompetence — good instructions, wrong or missing information |
 | Intent Engineering | What to want | Goal hierarchies, values docs, tradeoff specifications, decision boundaries, escalation logic | Per-organization | Misaligned optimization — task done correctly, actual goal undermined |
-| Judgment Engineering | What to doubt | Uncertainty protocols, scope boundaries, pre-implementation checkpoints, escalation conditions | Continuous | Confident wrongness — high metric performance, progressive real-world drift |
+| Judgment Engineering | What to doubt | Uncertainty protocols, scope boundaries, pre-implementation checkpoints, escalation conditions | Continuous | Confident wrongness at scale — high metric performance, progressive real-world drift |
 | Coherence Engineering | What to become | Behavioral guidelines, inter-agent protocols, system-level monitoring, architectural principles | Per-ecosystem | Collective drift — each agent correct, collective behavior wrong |
 | Evaluation Engineering | How to know | Test suites, assertion libraries, layer-attributed diagnostics, autonomous correction loops | Cross-layer | Silent failure — the system can't see what's breaking or where |
 | Harness Engineering | Where and how | Execution platform, tool integrations, orchestration definitions, CI/CD pipeline, session management | Infrastructure | Capability mismatch — the platform constrains what the cognitive layers could do |
+| Lexical Engineering (substrate) | How to say it | Controlled project lexicon, bound force vocabulary (RFC 2119), constraints block, paraphrase-sensitivity records | Every artifact of every layer | Misfiled failure — every layer checks out, yet the output changes when only the wording changes |
+
+The first five rows are layers, the next two are meta-functions, and the last is the substrate: the wording every other component is written in. It is not an eighth layer, and the sections below cover the seven components above it. The substrate is described in [the paper](https://doi.org/10.5281/zenodo.24692534) and in *The AI-Human Engineering Stack*.
 
 ---
 
