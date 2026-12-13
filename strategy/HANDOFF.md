@@ -112,6 +112,14 @@ answers/README/offer https://claude.ai/artifact/8GfCvf7a8Kxq1VvVsGxT7W
     committed) converted with LibreOffice (`soffice --headless --convert-to pdf`); after any edit, convert again and replace both.
     The QA gate's file and byte inventory now leaves out PDFs under `docs/` (downloads, not page weight). The pen-name surname is gone
     from `strategy/site-review/prelaunch-review-2026-10-25.md`; the repo's text has no hit left (git history and the published PDFs keep it).
+17. **2026-12-12/13:** Stances video, six candidate builds. Henrique wants a YouTube video on the fourteen stances after the series,
+    presented from an animated HTML file he steps through with the arrow keys (Firefox, his laptop). He could not pick among six art
+    directions, so all six were built in full for him to compare: A shadow theatre, B mode selector, C one sentence, D house of rooms,
+    E reversed deck, F the field. All live in `strategy/drafts/stances-video/` (git-ignored): one folder per build, `shared/` with the
+    single script (`beats.js`, 79 beats, about 30 minutes, supplier-contract scenario), the player (`deck.js`) and the checkers.
+    Briefs W42 (contract + six direction briefs), W43 (blind review), W44 (fix pass, with seven rulings that hold for any later work on
+    these builds). Each build: built by one agent, blind-reviewed by a fresh one, fixed, then checked at 1920x1080 and at the laptop's
+    real window (1536x864 at 125% scaling), held for 60 s, and timed in a visible Firefox window. State and open points: section 5, item 11.
 
 ## 5. What is left (suggested order)
 0. **Preprint published (2026-11-30):** https://doi.org/10.5281/zenodo.24692534 (Zenodo, preprint, CC BY-SA 4.0; the concept DOI for all
@@ -163,6 +171,20 @@ answers/README/offer https://claude.ai/artifact/8GfCvf7a8Kxq1VvVsGxT7W
     drafted in `strategy/drafts/aie-europe-2027/cfp-draft.md` (git-ignored): "Stop Rewriting the Prompt: Layer Attribution for Agent
     Failures", 18-minute breakout, with Mode Fluency as the company. Not submitted, no account created: the account, email, phone,
     headshot and the submit are Henrique's. The weak point is the same as the paper's (no data of our own; see item 0 a).
+11. **Stances video: recorded and published by Henrique from build F** (https://www.youtube.com/watch?v=-8YbK8ec7P0, "Mode Fluency and
+    the 14 Different Stances of Using AI"). **Public page built, not merged (2026-12-13):** branch `preview/stances-talk` adds
+    `docs/talk/stances/` (the same 79 beats, to step through by keys, mouse or touch; address modefluency.com/talk/stances/), a band
+    under the lede on stances.html, a card after 601 on learn.html and a line under the README's series table. Decided by Henrique:
+    speaker notes removed; the site's fonts (Newsreader, JetBrains Mono from Google Fonts; the draft's Sitka and Consolas are
+    Microsoft's and may not be served); landscape plays, portrait shows a turn-your-phone notice with the video link; plain fallbacks
+    (no script, reduced motion, and three tiers for slower devices: full, 10,000 grains, still pictures). Briefs W45 (build), W46
+    (blind review: 1 A, 4 B, 10 C; 12 fixed, see `strategy/site-review/review-2026-12-stances-talk.md`). Checks: `python
+    strategy/qa/talk_qa.py` (Chromium and Firefox; rotation, touch, fonts blocked and forced, tiers, no notes shipped) PASS, site QA
+    gate 97/97, skill tests 4/4. **Waiting for Henrique to look at the preview, then merge to main.** Not checked: real phones,
+    Safari/iOS, screen readers, frame times on real phone hardware. Open for him: the contents panel shows the part title "Cold open"
+    (rename in `docs/talk/stances/beats.js` PARTS if he wants); a link to the page in the YouTube description is his to add; the
+    "Mode Fluency" playlist (item 9). The six drafts stay in `strategy/drafts/stances-video/` (git-ignored; README.md there compares
+    them); F there is the recording master and is not to be edited.
 ## 6. How we worked (keep these conventions)
 - **Orchestrator thin, agents do bulk work.** Every delegated task got a written brief in `strategy/briefs/` (Minimal Viable Spec or PRD: inputs by path, exact output path, binary acceptance criteria, non-goals, uncertainty policy, budget, tier, "no helpers"). Agents write to disk and return ≤15 lines. Important artefacts get a **blind review** by a fresh agent that did not build them, then a fix pass by the builder, then the orchestrator verifies deterministically (greps, tests, contrast scans) before committing.
 - **Save early.** One run of three builders was lost to a cloud worker restart before any file was saved. Builders now write a working file within 15 minutes and keep a STATUS.md.

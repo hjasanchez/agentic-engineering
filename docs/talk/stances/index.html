@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Fourteen Stances, presented · Mode Fluency</title>
+<meta name="description" content="The fourteen stances one at a time: what each expects, how it fails, and its cardinal rule. The presentation from the video, to step through at your own pace.">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#060a08">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400..700&family=Newsreader:ital,opsz,wght@0,6..72,300..700;1,6..72,300..700&display=swap">
+<link rel="stylesheet" href="talk.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<noscript>
+<div class="nojs">
+<div class="card">
+<h1>The Fourteen Stances</h1>
+<p class="lead">This presentation needs JavaScript. The same material is in the video and on the stances page.</p>
+<p class="actions"><a class="btn" href="https://www.youtube.com/watch?v=-8YbK8ec7P0">Watch the video</a><a class="btn" href="../../stances.html">Read the stances</a></p>
+</div>
+</div>
+</noscript>
+<div class="portrait">
+<div class="card">
+<p class="kicker"><a href="../../index.html">Mode Fluency</a></p>
+<h1>The Fourteen Stances</h1>
+<p class="lead">Turn your phone sideways to step through the presentation.</p>
+<p class="actions"><a class="btn" href="https://www.youtube.com/watch?v=-8YbK8ec7P0">Watch the video</a><a class="btn" href="../../stances.html">Read the stances</a></p>
+</div>
+</div>
+<main id="app">
+<div id="stage"><canvas id="fc" width="1920" height="1080" aria-hidden="true"></canvas><div id="veil"></div><div id="type" aria-live="polite"></div></div>
+<div id="hit" aria-hidden="true"></div>
+<nav id="controls">
+<button type="button" class="cb" id="b-prev" aria-label="Previous"><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M12.5 4 6.5 10l6 6"/></svg></button>
+<span class="pos" id="pos"></span>
+<button type="button" class="cb" id="b-next" aria-label="Next"><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M7.5 4l6 6-6 6"/></svg></button>
+<button type="button" class="cb" id="b-list" aria-label="Contents" aria-haspopup="dialog" aria-expanded="false"><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M4 5.5h12M4 10h12M4 14.5h12"/></svg></button>
+<button type="button" class="cb" id="b-full" aria-label="Full screen"><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M3.5 8V3.5H8M12 3.5h4.5V8M16.5 12v4.5H12M8 16.5H3.5V12"/></svg></button>
+</nav>
+<section class="panel" id="start" aria-labelledby="start-title">
+<div class="card">
+<p class="kicker"><a href="../../index.html">Mode Fluency</a></p>
+<h1 id="start-title">The Fourteen Stances</h1>
+<p class="lead">The presentation from the video. Step through it at your own pace.</p>
+<p class="hint">Arrow keys, or tap the right and left sides of the screen.</p>
+<p class="actions"><button type="button" class="btn primary" id="b-start">Start</button><a class="btn" href="https://www.youtube.com/watch?v=-8YbK8ec7P0">Watch the video</a><a class="btn" href="../../stances.html">Read the stances</a></p>
+<p class="lic">Code MIT · documents CC BY-SA 4.0</p>
+</div>
+</section>
+<section class="panel" id="end" hidden>
+<div class="card end">
+<p class="kicker"><a href="../../index.html">Mode Fluency</a></p>
+<p class="actions"><button type="button" class="btn primary" id="b-again">Start again</button><a class="btn" href="https://www.youtube.com/watch?v=-8YbK8ec7P0">Watch the video</a><a class="btn" href="../../stances.html">Read the stances</a></p>
+</div>
+</section>
+<div class="panel" id="list" role="dialog" aria-modal="true" aria-label="Contents" hidden>
+<div class="list-top"><button type="button" class="btn" id="b-still" aria-pressed="false">Still pictures</button><button type="button" class="cb" id="b-close" aria-label="Close"><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M5 5l10 10M15 5 5 15"/></svg></button></div>
+<div class="list-body" id="list-body"></div>
+</div>
+</main>
+<script src="beats.js"></script>
+<script src="engine.js"></script>
+<script src="shapes.js"></script>
+<script src="type.js"></script>
+<script src="scenes.js"></script>
+<script src="scenes-a.js"></script>
+<script src="scenes-a2.js"></script>
+<script src="scenes-b.js"></script>
+<script src="scenes-c.js"></script>
+<script src="talk.js"></script>
+</body>
+</html>

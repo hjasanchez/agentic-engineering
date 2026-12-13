@@ -1,6 +1,7 @@
 # Mode Fluency website (Direction C, "The Field")
 
-Static site for Henrique Jr. Sanchez's practice. Nine pages of plain HTML, one stylesheet, two scripts. No build step,
+Static site for Henrique Jr. Sanchez's practice. Nine pages of plain HTML, one stylesheet, two scripts, plus one
+presentation page in `talk/stances/` with its own stylesheet and scripts. No build step,
 no framework, no package.json, no external scripts. Fonts come from Google Fonts (JetBrains Mono, Newsreader) with
 system fallbacks.
 
@@ -14,6 +15,9 @@ system fallbacks.
   the Stack diagram, the altimeter, the theme toggle). Each section runs only when its markup is on the page.
 - `assets/diagnose.js`: the self-diagnostic (question logic unchanged from the reviewed prototype) and its console UI.
 - `assets/favicon.svg`: the icon.
+- `talk/stances/`: the Fourteen Stances presentation (`index.html`, `talk.css`, `talk.js` the player, `beats.js` the script,
+  `engine.js`, `shapes.js`, `type.js` and `scenes*.js` the field). Not one of the nine pages: no site header or footer,
+  and the site QA gate does not load it; `strategy/qa/talk_qa.py` checks it.
 - `_qa/qa-report.md`: the final QA report (about.html links to it). `_qa/buildlog.json`: the numbers shown in the footer build log.
   The internal blind review (`_qa/blind-review.md`) was removed before launch.
 - `STATUS.md`: build status note; safe to delete before deploy.
