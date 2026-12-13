@@ -1,10 +1,10 @@
 # Site QA report
 
-Run: 2026-12-10, `strategy/qa/site_qa.py` on `C:\Users\henri\Desktop\CCode\modefluency\repo-agentic-engineering\docs`. Headless Chromium (Playwright for Python), pages from file://. Network: off (http/https requests answered locally, see section 1). Runtime 205 s.
+Run: 2026-12-13, `strategy/qa/site_qa.py` on `C:\Users\henri\Desktop\CCode\modefluency\repo-agentic-engineering\docs`. Headless Chromium (Playwright for Python), pages from file://. Network: off (http/https requests answered locally, see section 1). Runtime 185 s.
 
 **Result: PASS: 97 of 97 checks passed.**
 
-`--write-buildlog` rewrote: _qa/buildlog.json, about.html, calculator-problem.html, diagnose.html, index.html, learn.html, matrix.html, stack.html, stances.html, work.html.
+`--write-buildlog` rewrote: _qa/buildlog.json.
 
 ## Summary
 
@@ -12,8 +12,8 @@ Run: 2026-12-10, `strategy/qa/site_qa.py` on `C:\Users\henri\Desktop\CCode\modef
 |---|---|---|
 | Loads (72) | PASS | console errors 0; failed requests 0; loads with horizontal overflow 0 |
 | JavaScript off (18) | PASS | readable 18 of 18 |
-| Contrast light | PASS | 3,906 text elements; below 4.5:1: 0; lowest 5.23:1 (`p#stage-hint.sys.stage-hint` "Pointer or touch: you are the warm point. Disturb ", index.html 390); not parsed 0; exempt (disabled) 4 |
-| Contrast dark | PASS | 3,906 text elements; below 4.5:1: 0; lowest 6.07:1 (`h2#console-title.sys` "session: diagnose", diagnose.html 390); not parsed 0; exempt (disabled) 4 |
+| Contrast light | PASS | 3,930 text elements; below 4.5:1: 0; lowest 5.23:1 (`p#stage-hint.sys.stage-hint` "Pointer or touch: you are the warm point. Disturb ", index.html 390); not parsed 0; exempt (disabled) 4 |
+| Contrast dark | PASS | 3,930 text elements; below 4.5:1: 0; lowest 6.07:1 (`h2#console-title.sys` "session: diagnose", diagnose.html 390); not parsed 0; exempt (disabled) 4 |
 | Banned words | PASS | 0 hits |
 | Diagnostic | PASS | 26,880 of 26,880 return a result; derived from source 26,880; derived from UI 26,880 |
 | Footer build log | PASS | 0 mismatches; footers identical on all pages: yes |
@@ -23,8 +23,8 @@ Run: 2026-12-10, `strategy/qa/site_qa.py` on `C:\Users\henri\Desktop\CCode\modef
 | Item | Value |
 |---|---|
 | Pages | 9 (about.html, calculator-problem.html, diagnose.html, index.html, learn.html, matrix.html, stack.html, stances.html, work.html) |
-| Deployable files (excl. `_qa/`, STATUS.md) | 17 |
-| Deployable bytes | 343,126 |
+| Deployable files (excl. `_qa/`, STATUS.md) | 29 |
+| Deployable bytes | 512,690 |
 | External scripts | 0 |
 
 ## 1. Loads
@@ -106,7 +106,7 @@ Each row: one fresh browser context. Counts: console errors (incl. uncaught page
 | work.html | 1280 | dark | on | 0 | 0 | 0 | 1280 |
 | work.html | 1280 | dark | off (reduced) | 0 | 0 | 0 | 1280 |
 
-Requests answered locally (no network): fonts.googleapis.com (102), i.ytimg.com (70).
+Requests answered locally (no network): fonts.googleapis.com (102), i.ytimg.com (81).
 
 ## 2. JavaScript off
 
@@ -122,14 +122,14 @@ Requests answered locally (no network): fonts.googleapis.com (102), i.ytimg.com 
 | diagnose.html | 1280 | 3,578 | yes | 1280 | 0 | button.theme-toggle.js-only, div#console.console.js-only | yes |
 | index.html | 390 | 5,117 | yes | 390 | 0 | button.theme-toggle.js-only, div#circuit.circuit.js-only, div.compass-col.js-only, div.stance-picker.js-only, div.stance-stage.js-only, span.js-only | yes |
 | index.html | 1280 | 5,117 | yes | 1280 | 0 | button.theme-toggle.js-only, div#circuit.circuit.js-only, div.compass-col.js-only, div.stance-picker.js-only, div.stance-stage.js-only, span.js-only | yes |
-| learn.html | 390 | 3,685 | yes | 390 | 0 | button.theme-toggle.js-only | yes |
-| learn.html | 1280 | 3,685 | yes | 1280 | 0 | button.theme-toggle.js-only, div#altimeter.altimeter.js-only | yes |
+| learn.html | 390 | 3,870 | yes | 390 | 0 | button.theme-toggle.js-only | yes |
+| learn.html | 1280 | 3,870 | yes | 1280 | 0 | button.theme-toggle.js-only, div#altimeter.altimeter.js-only | yes |
 | matrix.html | 390 | 6,594 | yes | 390 | 0 | button.theme-toggle.js-only, section.section.matrix | yes |
 | matrix.html | 1280 | 6,594 | yes | 1280 | 0 | button.theme-toggle.js-only, section.section.matrix | yes |
 | stack.html | 390 | 15,642 | yes | 390 | 0 | button.theme-toggle.js-only | yes |
 | stack.html | 1280 | 16,332 | yes | 1280 | 0 | button.theme-toggle.js-only | yes |
-| stances.html | 390 | 14,997 | yes | 390 | 0 | button.theme-toggle.js-only, div.filters.js-only, p#stance-status.status.js-only, p.js-only, p.sys.sc-field | yes |
-| stances.html | 1280 | 14,997 | yes | 1280 | 0 | button.theme-toggle.js-only, div.filters.js-only, p#stance-status.status.js-only, p.js-only, p.sys.sc-field | yes |
+| stances.html | 390 | 15,088 | yes | 390 | 0 | button.theme-toggle.js-only, div.filters.js-only, p#stance-status.status.js-only, p.js-only, p.sys.sc-field | yes |
+| stances.html | 1280 | 15,088 | yes | 1280 | 0 | button.theme-toggle.js-only, div.filters.js-only, p#stance-status.status.js-only, p.js-only, p.sys.sc-field | yes |
 | work.html | 390 | 3,084 | yes | 390 | 0 | button.theme-toggle.js-only | yes |
 | work.html | 1280 | 3,084 | yes | 1280 | 0 | button.theme-toggle.js-only | yes |
 
@@ -139,8 +139,8 @@ Every visible text element, reduced-motion loads at 390 and 1280, plus interacti
 
 | Theme | Elements | Below 4.5 | Lowest | Element | Text | Page | Width | State |
 |---|---|---|---|---|---|---|---|---|
-| light | 3,906 | 0 | 5.23 | `p#stage-hint.sys.stage-hint` | Pointer or touch: you are the warm point. Disturb  | index.html | 390 | load |
-| dark | 3,906 | 0 | 6.07 | `h2#console-title.sys` | session: diagnose | diagnose.html | 390 | load |
+| light | 3,930 | 0 | 5.23 | `p#stage-hint.sys.stage-hint` | Pointer or touch: you are the warm point. Disturb  | index.html | 390 | load |
+| dark | 3,930 | 0 | 6.07 | `h2#console-title.sys` | session: diagnose | diagnose.html | 390 | load |
 
 **Light: lowest ten**
 
@@ -200,10 +200,10 @@ Per scan:
 | index.html | 390 | dark | load | 201 | 6.07 |
 | index.html | 1280 | light | load | 208 | 5.23 |
 | index.html | 1280 | dark | load | 208 | 6.07 |
-| learn.html | 390 | light | load | 100 | 5.43 |
-| learn.html | 390 | dark | load | 100 | 6.82 |
-| learn.html | 1280 | light | load | 108 | 5.43 |
-| learn.html | 1280 | dark | load | 108 | 6.82 |
+| learn.html | 390 | light | load | 106 | 5.43 |
+| learn.html | 390 | dark | load | 106 | 6.82 |
+| learn.html | 1280 | light | load | 114 | 5.43 |
+| learn.html | 1280 | dark | load | 114 | 6.82 |
 | matrix.html | 390 | light | load | 230 | 5.43 |
 | matrix.html | 390 | light | Librarian selected | 230 | 5.43 |
 | matrix.html | 390 | dark | load | 230 | 6.07 |
@@ -216,14 +216,14 @@ Per scan:
 | stack.html | 390 | dark | load | 278 | 6.07 |
 | stack.html | 1280 | light | load | 305 | 5.43 |
 | stack.html | 1280 | dark | load | 305 | 6.07 |
-| stances.html | 390 | light | load | 311 | 5.43 |
-| stances.html | 390 | light | first layer filter on | 113 | 5.43 |
-| stances.html | 390 | dark | load | 311 | 6.07 |
-| stances.html | 390 | dark | first layer filter on | 113 | 6.07 |
-| stances.html | 1280 | light | load | 311 | 5.43 |
-| stances.html | 1280 | light | first layer filter on | 113 | 5.43 |
-| stances.html | 1280 | dark | load | 311 | 6.07 |
-| stances.html | 1280 | dark | first layer filter on | 113 | 6.07 |
+| stances.html | 390 | light | load | 314 | 5.43 |
+| stances.html | 390 | light | first layer filter on | 116 | 5.43 |
+| stances.html | 390 | dark | load | 314 | 6.07 |
+| stances.html | 390 | dark | first layer filter on | 116 | 6.07 |
+| stances.html | 1280 | light | load | 314 | 5.43 |
+| stances.html | 1280 | light | first layer filter on | 116 | 5.43 |
+| stances.html | 1280 | dark | load | 314 | 6.07 |
+| stances.html | 1280 | dark | first layer filter on | 116 | 6.07 |
 | work.html | 390 | light | load | 95 | 5.43 |
 | work.html | 390 | dark | load | 95 | 6.82 |
 | work.html | 1280 | light | load | 95 | 5.43 |
@@ -267,14 +267,14 @@ The footer is static HTML in every page (`<ol id="ticker-lines">`), plus the abo
 | Source | Item | Claimed | Measured | Match |
 |---|---|---|---|---|
 | about.html footer | pages | 9 | 9 | yes |
-| about.html footer | files | 17 | 17 | yes |
+| about.html footer | files | 29 | 29 | yes |
 | about.html footer | external_scripts | 0 | 0 | yes |
-| about.html footer | bytes | 343126 | 343126 | yes |
+| about.html footer | bytes | 512690 | 512690 | yes |
 | about.html footer | loads | 72 | 72 | yes |
 | about.html footer | console_errors | 0 | 0 | yes |
 | about.html footer | failed_requests | 0 | 0 | yes |
 | about.html footer | overflow | 0 | 0 | yes |
-| about.html footer | contrast_elements | 3906 | 3906 | yes |
+| about.html footer | contrast_elements | 3930 | 3930 | yes |
 | about.html footer | lowest_light | 5.23 | 5.23 | yes |
 | about.html footer | lowest_dark | 6.07 | 6.07 | yes |
 | about.html footer | diag_ok | 26880 | 26880 | yes |
@@ -283,14 +283,14 @@ The footer is static HTML in every page (`<ol id="ticker-lines">`), plus the abo
 | about.html footer | checks_passed | 97 | 97 | yes |
 | about.html footer | checks_total | 97 | 97 | yes |
 | calculator-problem.html footer | pages | 9 | 9 | yes |
-| calculator-problem.html footer | files | 17 | 17 | yes |
+| calculator-problem.html footer | files | 29 | 29 | yes |
 | calculator-problem.html footer | external_scripts | 0 | 0 | yes |
-| calculator-problem.html footer | bytes | 343126 | 343126 | yes |
+| calculator-problem.html footer | bytes | 512690 | 512690 | yes |
 | calculator-problem.html footer | loads | 72 | 72 | yes |
 | calculator-problem.html footer | console_errors | 0 | 0 | yes |
 | calculator-problem.html footer | failed_requests | 0 | 0 | yes |
 | calculator-problem.html footer | overflow | 0 | 0 | yes |
-| calculator-problem.html footer | contrast_elements | 3906 | 3906 | yes |
+| calculator-problem.html footer | contrast_elements | 3930 | 3930 | yes |
 | calculator-problem.html footer | lowest_light | 5.23 | 5.23 | yes |
 | calculator-problem.html footer | lowest_dark | 6.07 | 6.07 | yes |
 | calculator-problem.html footer | diag_ok | 26880 | 26880 | yes |
@@ -299,14 +299,14 @@ The footer is static HTML in every page (`<ol id="ticker-lines">`), plus the abo
 | calculator-problem.html footer | checks_passed | 97 | 97 | yes |
 | calculator-problem.html footer | checks_total | 97 | 97 | yes |
 | diagnose.html footer | pages | 9 | 9 | yes |
-| diagnose.html footer | files | 17 | 17 | yes |
+| diagnose.html footer | files | 29 | 29 | yes |
 | diagnose.html footer | external_scripts | 0 | 0 | yes |
-| diagnose.html footer | bytes | 343126 | 343126 | yes |
+| diagnose.html footer | bytes | 512690 | 512690 | yes |
 | diagnose.html footer | loads | 72 | 72 | yes |
 | diagnose.html footer | console_errors | 0 | 0 | yes |
 | diagnose.html footer | failed_requests | 0 | 0 | yes |
 | diagnose.html footer | overflow | 0 | 0 | yes |
-| diagnose.html footer | contrast_elements | 3906 | 3906 | yes |
+| diagnose.html footer | contrast_elements | 3930 | 3930 | yes |
 | diagnose.html footer | lowest_light | 5.23 | 5.23 | yes |
 | diagnose.html footer | lowest_dark | 6.07 | 6.07 | yes |
 | diagnose.html footer | diag_ok | 26880 | 26880 | yes |
@@ -315,14 +315,14 @@ The footer is static HTML in every page (`<ol id="ticker-lines">`), plus the abo
 | diagnose.html footer | checks_passed | 97 | 97 | yes |
 | diagnose.html footer | checks_total | 97 | 97 | yes |
 | index.html footer | pages | 9 | 9 | yes |
-| index.html footer | files | 17 | 17 | yes |
+| index.html footer | files | 29 | 29 | yes |
 | index.html footer | external_scripts | 0 | 0 | yes |
-| index.html footer | bytes | 343126 | 343126 | yes |
+| index.html footer | bytes | 512690 | 512690 | yes |
 | index.html footer | loads | 72 | 72 | yes |
 | index.html footer | console_errors | 0 | 0 | yes |
 | index.html footer | failed_requests | 0 | 0 | yes |
 | index.html footer | overflow | 0 | 0 | yes |
-| index.html footer | contrast_elements | 3906 | 3906 | yes |
+| index.html footer | contrast_elements | 3930 | 3930 | yes |
 | index.html footer | lowest_light | 5.23 | 5.23 | yes |
 | index.html footer | lowest_dark | 6.07 | 6.07 | yes |
 | index.html footer | diag_ok | 26880 | 26880 | yes |
@@ -331,14 +331,14 @@ The footer is static HTML in every page (`<ol id="ticker-lines">`), plus the abo
 | index.html footer | checks_passed | 97 | 97 | yes |
 | index.html footer | checks_total | 97 | 97 | yes |
 | learn.html footer | pages | 9 | 9 | yes |
-| learn.html footer | files | 17 | 17 | yes |
+| learn.html footer | files | 29 | 29 | yes |
 | learn.html footer | external_scripts | 0 | 0 | yes |
-| learn.html footer | bytes | 343126 | 343126 | yes |
+| learn.html footer | bytes | 512690 | 512690 | yes |
 | learn.html footer | loads | 72 | 72 | yes |
 | learn.html footer | console_errors | 0 | 0 | yes |
 | learn.html footer | failed_requests | 0 | 0 | yes |
 | learn.html footer | overflow | 0 | 0 | yes |
-| learn.html footer | contrast_elements | 3906 | 3906 | yes |
+| learn.html footer | contrast_elements | 3930 | 3930 | yes |
 | learn.html footer | lowest_light | 5.23 | 5.23 | yes |
 | learn.html footer | lowest_dark | 6.07 | 6.07 | yes |
 | learn.html footer | diag_ok | 26880 | 26880 | yes |
@@ -347,14 +347,14 @@ The footer is static HTML in every page (`<ol id="ticker-lines">`), plus the abo
 | learn.html footer | checks_passed | 97 | 97 | yes |
 | learn.html footer | checks_total | 97 | 97 | yes |
 | matrix.html footer | pages | 9 | 9 | yes |
-| matrix.html footer | files | 17 | 17 | yes |
+| matrix.html footer | files | 29 | 29 | yes |
 | matrix.html footer | external_scripts | 0 | 0 | yes |
-| matrix.html footer | bytes | 343126 | 343126 | yes |
+| matrix.html footer | bytes | 512690 | 512690 | yes |
 | matrix.html footer | loads | 72 | 72 | yes |
 | matrix.html footer | console_errors | 0 | 0 | yes |
 | matrix.html footer | failed_requests | 0 | 0 | yes |
 | matrix.html footer | overflow | 0 | 0 | yes |
-| matrix.html footer | contrast_elements | 3906 | 3906 | yes |
+| matrix.html footer | contrast_elements | 3930 | 3930 | yes |
 | matrix.html footer | lowest_light | 5.23 | 5.23 | yes |
 | matrix.html footer | lowest_dark | 6.07 | 6.07 | yes |
 | matrix.html footer | diag_ok | 26880 | 26880 | yes |
@@ -363,14 +363,14 @@ The footer is static HTML in every page (`<ol id="ticker-lines">`), plus the abo
 | matrix.html footer | checks_passed | 97 | 97 | yes |
 | matrix.html footer | checks_total | 97 | 97 | yes |
 | stack.html footer | pages | 9 | 9 | yes |
-| stack.html footer | files | 17 | 17 | yes |
+| stack.html footer | files | 29 | 29 | yes |
 | stack.html footer | external_scripts | 0 | 0 | yes |
-| stack.html footer | bytes | 343126 | 343126 | yes |
+| stack.html footer | bytes | 512690 | 512690 | yes |
 | stack.html footer | loads | 72 | 72 | yes |
 | stack.html footer | console_errors | 0 | 0 | yes |
 | stack.html footer | failed_requests | 0 | 0 | yes |
 | stack.html footer | overflow | 0 | 0 | yes |
-| stack.html footer | contrast_elements | 3906 | 3906 | yes |
+| stack.html footer | contrast_elements | 3930 | 3930 | yes |
 | stack.html footer | lowest_light | 5.23 | 5.23 | yes |
 | stack.html footer | lowest_dark | 6.07 | 6.07 | yes |
 | stack.html footer | diag_ok | 26880 | 26880 | yes |
@@ -379,14 +379,14 @@ The footer is static HTML in every page (`<ol id="ticker-lines">`), plus the abo
 | stack.html footer | checks_passed | 97 | 97 | yes |
 | stack.html footer | checks_total | 97 | 97 | yes |
 | stances.html footer | pages | 9 | 9 | yes |
-| stances.html footer | files | 17 | 17 | yes |
+| stances.html footer | files | 29 | 29 | yes |
 | stances.html footer | external_scripts | 0 | 0 | yes |
-| stances.html footer | bytes | 343126 | 343126 | yes |
+| stances.html footer | bytes | 512690 | 512690 | yes |
 | stances.html footer | loads | 72 | 72 | yes |
 | stances.html footer | console_errors | 0 | 0 | yes |
 | stances.html footer | failed_requests | 0 | 0 | yes |
 | stances.html footer | overflow | 0 | 0 | yes |
-| stances.html footer | contrast_elements | 3906 | 3906 | yes |
+| stances.html footer | contrast_elements | 3930 | 3930 | yes |
 | stances.html footer | lowest_light | 5.23 | 5.23 | yes |
 | stances.html footer | lowest_dark | 6.07 | 6.07 | yes |
 | stances.html footer | diag_ok | 26880 | 26880 | yes |
@@ -395,14 +395,14 @@ The footer is static HTML in every page (`<ol id="ticker-lines">`), plus the abo
 | stances.html footer | checks_passed | 97 | 97 | yes |
 | stances.html footer | checks_total | 97 | 97 | yes |
 | work.html footer | pages | 9 | 9 | yes |
-| work.html footer | files | 17 | 17 | yes |
+| work.html footer | files | 29 | 29 | yes |
 | work.html footer | external_scripts | 0 | 0 | yes |
-| work.html footer | bytes | 343126 | 343126 | yes |
+| work.html footer | bytes | 512690 | 512690 | yes |
 | work.html footer | loads | 72 | 72 | yes |
 | work.html footer | console_errors | 0 | 0 | yes |
 | work.html footer | failed_requests | 0 | 0 | yes |
 | work.html footer | overflow | 0 | 0 | yes |
-| work.html footer | contrast_elements | 3906 | 3906 | yes |
+| work.html footer | contrast_elements | 3930 | 3930 | yes |
 | work.html footer | lowest_light | 5.23 | 5.23 | yes |
 | work.html footer | lowest_dark | 6.07 | 6.07 | yes |
 | work.html footer | diag_ok | 26880 | 26880 | yes |
@@ -411,14 +411,14 @@ The footer is static HTML in every page (`<ol id="ticker-lines">`), plus the abo
 | work.html footer | checks_passed | 97 | 97 | yes |
 | work.html footer | checks_total | 97 | 97 | yes |
 | _qa/buildlog.json | pages | 9 | 9 | yes |
-| _qa/buildlog.json | files | 17 | 17 | yes |
+| _qa/buildlog.json | files | 29 | 29 | yes |
 | _qa/buildlog.json | external_scripts | 0 | 0 | yes |
-| _qa/buildlog.json | bytes | 343126 | 343126 | yes |
+| _qa/buildlog.json | bytes | 512690 | 512690 | yes |
 | _qa/buildlog.json | loads | 72 | 72 | yes |
 | _qa/buildlog.json | console_errors | 0 | 0 | yes |
 | _qa/buildlog.json | failed_requests | 0 | 0 | yes |
 | _qa/buildlog.json | overflow | 0 | 0 | yes |
-| _qa/buildlog.json | contrast_elements | 3906 | 3906 | yes |
+| _qa/buildlog.json | contrast_elements | 3930 | 3930 | yes |
 | _qa/buildlog.json | lowest_light | 5.23 | 5.23 | yes |
 | _qa/buildlog.json | lowest_dark | 6.07 | 6.07 | yes |
 | _qa/buildlog.json | diag_ok | 26880 | 26880 | yes |

@@ -27,6 +27,8 @@ A video series that assumes you already know how to do your job and teaches you 
 | **501** | agent users going hands-free | workflows, loops and goals, what to write down before you walk away, tokenomics, local inference, diagnostic questions | [video](https://youtu.be/t5IAq8ljyhQ) | [PDF](AI%20501%20%40%20Workplace.pdf) |
 | **601** | agent users adding more agents | when more agents help, orchestration patterns, lights on vs lights off, jagged models, keeping many parts to one purpose | [video](https://youtu.be/OTdUoiUhgwA) | [PDF](AI%20601%20%40%20Workplace.pdf) |
 
+**The Fourteen Stances:** [video](https://www.youtube.com/watch?v=-8YbK8ec7P0) · [presentation you can step through](https://modefluency.com/talk/stances/)
+
 Short on time? **[The six modules in one document](AI%20%40%20Workplace%20-%20distilled.pdf)** (34 pages, also at [modefluency.com](https://modefluency.com/ai-at-workplace-distilled.pdf)): read it in about 40 minutes, or give it to your AI assistant and discuss your own work against it.
 
 ## Diagnose: run it with your own agent
