@@ -172,7 +172,7 @@ answers/README/offer https://claude.ai/artifact/8GfCvf7a8Kxq1VvVsGxT7W
     Failures", 18-minute breakout, with Mode Fluency as the company. Not submitted, no account created: the account, email, phone,
     headshot and the submit are Henrique's. The weak point is the same as the paper's (no data of our own; see item 0 a).
 11. **Stances video: recorded and published by Henrique from build F** (https://www.youtube.com/watch?v=-8YbK8ec7P0, "Mode Fluency and
-    the 14 Different Stances of Using AI"). **Public page built, not merged (2026-12-13):** branch `preview/stances-talk` adds
+    the 14 Different Stances of Using AI"). **Public page live (2026-12-13):** PR #25 (branch `preview/stances-talk`, merged to main on Henrique's go-ahead) adds
     `docs/talk/stances/` (the same 79 beats, to step through by keys, mouse or touch; address modefluency.com/talk/stances/), a band
     under the lede on stances.html, a card after 601 on learn.html and a line under the README's series table. Decided by Henrique:
     speaker notes removed; the site's fonts (Newsreader, JetBrains Mono from Google Fonts; the draft's Sitka and Consolas are
@@ -180,7 +180,7 @@ answers/README/offer https://claude.ai/artifact/8GfCvf7a8Kxq1VvVsGxT7W
     (no script, reduced motion, and three tiers for slower devices: full, 10,000 grains, still pictures). Briefs W45 (build), W46
     (blind review: 1 A, 4 B, 10 C; 12 fixed, see `strategy/site-review/review-2026-12-stances-talk.md`). Checks: `python
     strategy/qa/talk_qa.py` (Chromium and Firefox; rotation, touch, fonts blocked and forced, tiers, no notes shipped) PASS, site QA
-    gate 97/97, skill tests 4/4. **Waiting for Henrique to look at the preview, then merge to main.** Not checked: real phones,
+    gate 97/97, skill tests 4/4. Live check after the merge: all 12 files at modefluency.com/talk/stances/ match main byte for byte; the page starts and steps in Chromium and Firefox with 0 console errors and 0 failed requests, both fonts loaded; the links on the live stances and learn pages are there; the video thumbnail answers 200. Not checked: real phones,
     Safari/iOS, screen readers, frame times on real phone hardware. Open for him: the contents panel shows the part title "Cold open"
     (rename in `docs/talk/stances/beats.js` PARTS if he wants); a link to the page in the YouTube description is his to add; the
     "Mode Fluency" playlist (item 9). The six drafts stay in `strategy/drafts/stances-video/` (git-ignored; README.md there compares
