@@ -177,6 +177,9 @@ answers/README/offer https://claude.ai/artifact/8GfCvf7a8Kxq1VvVsGxT7W
     uploading are Henrique's. After he picks: one more pass on the chosen build only (his wording changes go in `shared/beats.js`,
     which all six read), a watched run-through with his recorder on, then the "Mode Fluency" playlist (section 5, item 9).
     The frame-time script `shared/perf.py` needs a visible, uncovered Firefox window; it marks a run INVALID if the window was hidden.
+    All six pass the checker at both window sizes after two fix rounds. Recommendation on file: A, with F as the alternative. Open:
+    the round-two speed fixes on B, D and E were only measured while another job loaded the machine (A held 60 frames a second even
+    then; E was weakest); no take with a screen recorder yet; a forced Windows restart at 02:17 on 13 Dec cost no files.
 ## 6. How we worked (keep these conventions)
 - **Orchestrator thin, agents do bulk work.** Every delegated task got a written brief in `strategy/briefs/` (Minimal Viable Spec or PRD: inputs by path, exact output path, binary acceptance criteria, non-goals, uncertainty policy, budget, tier, "no helpers"). Agents write to disk and return ≤15 lines. Important artefacts get a **blind review** by a fresh agent that did not build them, then a fix pass by the builder, then the orchestrator verifies deterministically (greps, tests, contrast scans) before committing.
 - **Save early.** One run of three builders was lost to a cloud worker restart before any file was saved. Builders now write a working file within 15 minutes and keep a STATUS.md.
