@@ -265,6 +265,16 @@ def md_escape(s: str) -> str:
     return str(s).replace("|", "\\|").replace("\n", " ")
 
 
+TEXT_SUFFIXES = {"", ".css", ".html", ".js", ".json", ".md", ".svg", ".txt", ".xml"}
+
+
+def served_size(p: Path) -> int:
+    """Bytes as the host serves the file. The repository stores text with LF line endings; a Windows
+    checkout may hold CRLF, which would overstate the size by one byte per line."""
+    data = p.read_bytes()
+    return len(data.replace(b"\r\n", b"\n")) if p.suffix.lower() in TEXT_SUFFIXES else len(data)
+
+
 def deployable_files(docs: Path) -> list[Path]:
     out = []
     for p in sorted(docs.rglob("*")):
@@ -510,7 +520,7 @@ def main() -> int:
     # inventory
     dep = deployable_files(docs)
     ext_scripts = sum(len(re.findall(r"<script[^>]+src=[\"']https?://", (docs / p).read_text(encoding="utf-8"), re.I)) for p in pages)
-    inventory = {"pages": len(pages), "files": len(dep), "bytes": sum(p.stat().st_size for p in dep), "external_scripts": ext_scripts}
+    inventory = {"pages": len(pages), "files": len(dep), "bytes": sum(served_size(p) for p in dep), "external_scripts": ext_scripts}
 
     loads, contrast_runs, nojs, stubbed = [], [], [], {}
     banned_text = {}  # page -> list of (source, text)
