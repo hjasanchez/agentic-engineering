@@ -174,7 +174,7 @@ answers/README/offer https://claude.ai/artifact/8GfCvf7a8Kxq1VvVsGxT7W
 11. **Stances video: recorded and published by Henrique from build F** (https://www.youtube.com/watch?v=-8YbK8ec7P0, "Mode Fluency and
     the 14 Different Stances of Using AI"). **Public page live (2026-12-13):** PR #25 (branch `preview/stances-talk`, merged to main on Henrique's go-ahead) adds
     `docs/talk/stances/` (the same 79 beats, to step through by keys, mouse or touch; address modefluency.com/talk/stances/), a band
-    under the lede on stances.html, a card after 601 on learn.html and a line under the README's series table. Decided by Henrique:
+    under the lede on stances.html, a card after 601 on learn.html and a line under the README's series table. The home page links the video too (2026-12-22, Henrique's go-ahead): "Watch the video" beside "See all fourteen stances" in the Stance row of the four axes. Decided by Henrique:
     speaker notes removed; the site's fonts (Newsreader, JetBrains Mono from Google Fonts; the draft's Sitka and Consolas are
     Microsoft's and may not be served); landscape plays, portrait shows a turn-your-phone notice with the video link; plain fallbacks
     (no script, reduced motion, and three tiers for slower devices: full, 10,000 grains, still pictures). Briefs W45 (build), W46
