@@ -120,6 +120,11 @@ answers/README/offer https://claude.ai/artifact/8GfCvf7a8Kxq1VvVsGxT7W
     Briefs W42 (contract + six direction briefs), W43 (blind review), W44 (fix pass, with seven rulings that hold for any later work on
     these builds). Each build: built by one agent, blind-reviewed by a fresh one, fixed, then checked at 1920x1080 and at the laptop's
     real window (1536x864 at 125% scaling), held for 60 s, and timed in a visible Firefox window. State and open points: section 5, item 11.
+18. **2026-12-24:** the summary document corrected. A source check of the series found statements with no source, a wrong credit or wording
+    stronger than the evidence; Henrique approved 21 changes from a table (among them: the 120,000-token and 10-to-20-turn rules, what
+    lights-off teams share, the human-approval exception now credited to Meta, Strathern named for "When a measure becomes a target").
+    Applied to his Word source, converted with LibreOffice, both PDFs replaced (identical, still 34 pages). Blind review (brief W47):
+    all 21 in, nothing else changed; its leftover wording points went to Henrique. The slides and videos were not touched: see section 5, item 9.
 
 ## 5. What is left (suggested order)
 0. **Preprint published (2026-11-30):** https://doi.org/10.5281/zenodo.24692534 (Zenodo, preprint, CC BY-SA 4.0; the concept DOI for all
@@ -166,6 +171,8 @@ answers/README/offer https://claude.ai/artifact/8GfCvf7a8Kxq1VvVsGxT7W
    section on YouTube (Henrique's; then the learn page links the playlist); 601 has no route from the site diagnostic (no question
    asks about several agents); work.html's workshop line now says "101 to 601 material", which widens the offer by two modules
    (Henrique to confirm or revert); the skill's references still stop at AI 401. The 90-day plan is in STRATEGY_BRIEF.md §3.5.
+   Slides that still carry statements corrected in the summary document on 2026-12-24 (PDF page): 101: 18; 201: 5, 9; 301: 14, 27, 28, 33,
+   36, 37; 401: 13, 14, 16, 17, 31, 38; 501: 11, 32, 33, 35; 601: 7, 18, 31, 39, 42, 50. Whether to correct slides or videos is Henrique's call.
 10. **Conference talk on the Stack (2026-12-05):** AI Engineer Europe 2027 (London, 17–19 Feb) call for speakers closes 31 Dec 2026,
     23:59 PT (1 Jan 08:59 in Sweden), three submissions per user, about 10% accepted in 2026 by the organisers' own figure. A proposal is
     drafted in `strategy/drafts/aie-europe-2027/cfp-draft.md` (git-ignored): "Stop Rewriting the Prompt: Layer Attribution for Agent
