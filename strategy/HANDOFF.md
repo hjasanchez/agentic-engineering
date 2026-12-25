@@ -124,7 +124,7 @@ answers/README/offer https://claude.ai/artifact/8GfCvf7a8Kxq1VvVsGxT7W
     stronger than the evidence; Henrique approved 21 changes from a table (among them: the 120,000-token and 10-to-20-turn rules, what
     lights-off teams share, the human-approval exception now credited to Meta, Strathern named for "When a measure becomes a target").
     Applied to his Word source, converted with LibreOffice, both PDFs replaced (identical, still 34 pages). Blind review (brief W47):
-    all 21 in, nothing else changed; its leftover wording points went to Henrique. The slides and videos were not touched: see section 5, item 9.
+    all 21 in, nothing else changed; its six leftover wording points were fixed on 2026-12-25 on his yes. The slides and videos were not touched: see section 5, item 9.
 
 ## 5. What is left (suggested order)
 0. **Preprint published (2026-11-30):** https://doi.org/10.5281/zenodo.24692534 (Zenodo, preprint, CC BY-SA 4.0; the concept DOI for all
