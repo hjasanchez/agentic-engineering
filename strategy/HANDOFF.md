@@ -172,7 +172,7 @@ answers/README/offer https://claude.ai/artifact/8GfCvf7a8Kxq1VvVsGxT7W
    asks about several agents); work.html's workshop line now says "101 to 601 material", which widens the offer by two modules
    (Henrique to confirm or revert); the skill's references still stop at AI 401. The 90-day plan is in STRATEGY_BRIEF.md §3.5.
    Slides that still carry statements corrected in the summary document on 2026-12-24 (PDF page): 101: 18; 201: 5, 9; 301: 14, 27, 28, 33,
-   36, 37; 401: 13, 14, 16, 17, 31, 38; 501: 11, 32, 33, 35; 601: 7, 18, 31, 39, 42, 50. Whether to correct slides or videos is Henrique's call.
+   36, 37; 401: 13, 14, 16, 17, 31, 38; 501: 11, 32, 33, 35; 601: 7, 18, 31, 39, 42, 50. Henrique decided on 2026-12-25 to leave the decks as they are.
 10. **Conference talk on the Stack (2026-12-05):** AI Engineer Europe 2027 (London, 17–19 Feb) call for speakers closes 31 Dec 2026,
     23:59 PT (1 Jan 08:59 in Sweden), three submissions per user, about 10% accepted in 2026 by the organisers' own figure. A proposal is
     drafted in `strategy/drafts/aie-europe-2027/cfp-draft.md` (git-ignored): "Stop Rewriting the Prompt: Layer Attribution for Agent
